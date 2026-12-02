@@ -245,7 +245,7 @@
       "guest": "Katya Gubanova",
       "role": "Leads marketing, Workfully",
       "bio": "Joined Workfully as its first marketing hire at the start of 2025. Has built marketing functions before, including launching new markets.",
-      "url": "https://youtu.be/JFWVq-HOAPA",
+      "url": "https://www.youtube.com/watch?v=JFWVq-HOAPA",
       "take": "Get comfortable with failing and with not finishing things. That's how you learn what works, and how you stop doubting yourself.",
       "example": {
         "name": "Workfully",
@@ -307,7 +307,8 @@
           "use": "The company page as the first impression buyers get"
         }
       ],
-      "thumb": "thumbs/ep3.jpg"
+      "thumb": "thumbs/ep3.jpg",
+      "title": "How Do I Build a Marketing Function From Scratch?"
     }
   ],
   "questions": [
