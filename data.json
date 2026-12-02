@@ -1,0 +1,1648 @@
+{
+  "updated": "2026-12-02",
+  "series": {
+    "name": "Dad, How Do I B2B?",
+    "host": "Ghalib Hassam",
+    "premise": "I ask experienced marketers some of the most basic questions in B2B marketing, and they break down how they've actually done these things at the companies they've worked with.",
+    "promise": "No question is stupid or too simple. If you've ever felt embarrassed to ask it, I'll probably ask it here.",
+    "youtube": "https://www.youtube.com/@GhalibHassam",
+    "linkedin": "https://www.linkedin.com/in/ghalibhassam/",
+    "formspree": "https://formspree.io/f/xeagylgl"
+  },
+  "topics": [
+    {
+      "id": "starting",
+      "name": "Starting as the first marketer"
+    },
+    {
+      "id": "icp",
+      "name": "ICP and targeting"
+    },
+    {
+      "id": "basics",
+      "name": "SEO, AEO and GEO basics"
+    },
+    {
+      "id": "fit",
+      "name": "Is SEO right for us?"
+    },
+    {
+      "id": "research",
+      "name": "Customer research"
+    },
+    {
+      "id": "keywords",
+      "name": "Keyword and prompt research"
+    },
+    {
+      "id": "priorities",
+      "name": "Prioritising"
+    },
+    {
+      "id": "pages",
+      "name": "Building the pages"
+    },
+    {
+      "id": "offsite",
+      "name": "Getting mentioned elsewhere"
+    },
+    {
+      "id": "brand",
+      "name": "Brand vs revenue"
+    },
+    {
+      "id": "channels",
+      "name": "Channels and content"
+    },
+    {
+      "id": "stakeholders",
+      "name": "Stakeholders and buy-in"
+    },
+    {
+      "id": "leadership",
+      "name": "Leadership and results"
+    },
+    {
+      "id": "experiments",
+      "name": "Budget and experiments"
+    },
+    {
+      "id": "ai",
+      "name": "AI at work"
+    },
+    {
+      "id": "career",
+      "name": "Your career"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "ep1",
+      "num": 1,
+      "question": "How do I get my B2B company found on Google and in AI answers?",
+      "guest": "Sam Dunning",
+      "role": "Founder, Breaking B2B",
+      "bio": "10+ years in SEO and web. His agency, Breaking B2B, works only with B2B and SaaS companies on SEO and AI search.",
+      "url": "https://www.youtube.com/watch?v=Z-fxXhI_Bok",
+      "take": "SEO and AI search aren't massively different. The game has moved from winning the click to getting your brand on the buyer's shortlist.",
+      "example": {
+        "name": "Fibbler",
+        "what": "LinkedIn ads attribution software, now expanding to Google and Meta ads",
+        "facts": [
+          "Bootstrapped to about $1.5M ARR with two or three full-time people",
+          "Started with zero SEO, up against heavily funded competitors",
+          "Now gets about 15% of its leads, pipeline and sign-ups from SEO and AI search"
+        ]
+      },
+      "slug": "episode-1",
+      "playbookTitle": "Sam's SEO and AI search playbook, in order",
+      "playbookIntro": "The process he described for Fibbler, from \"should we even do this?\" to keeping pages fresh.",
+      "playbook": [
+        {
+          "step": "Check it's a fit",
+          "detail": "Are people already searching for what you sell? Can leadership wait around 90 days?"
+        },
+        {
+          "step": "Do customer research",
+          "detail": "Calls, recently won and churned customers, their exact words."
+        },
+        {
+          "step": "Build the money matrix",
+          "detail": "Offer names, money verticals, competitors, jobs to be done."
+        },
+        {
+          "step": "Prioritise",
+          "detail": "Low difficulty, high buying intent. Competitor and alternatives searches first."
+        },
+        {
+          "step": "Build the pages",
+          "detail": "Copy the page type that already ranks, then make it more useful."
+        },
+        {
+          "step": "Get mentioned",
+          "detail": "Outreach to the sources AI tools cite, plus review sites."
+        },
+        {
+          "step": "Refresh",
+          "detail": "Update money pages every three to four months."
+        }
+      ],
+      "tools": [
+        {
+          "name": "Fathom, Gong, Fireflies",
+          "use": "Record sales and customer calls"
+        },
+        {
+          "name": "Claude",
+          "use": "Query your calls and research; filter keyword lists"
+        },
+        {
+          "name": "ChatGPT and Google",
+          "use": "Search your money terms to see who gets recommended"
+        },
+        {
+          "name": "Ahrefs, Semrush, DataForSEO",
+          "use": "Check search volume and keyword difficulty"
+        },
+        {
+          "name": "Loom",
+          "use": "Short personal videos for outreach"
+        },
+        {
+          "name": "G2, Capterra, Software Advice, Clutch",
+          "use": "Review sites AI answers often cite"
+        }
+      ],
+      "title": "How To Do SEO & AEO in 2027",
+      "thumb": "thumbs/ep1.jpg"
+    },
+    {
+      "id": "ep2",
+      "num": 2,
+      "slug": "episode-2",
+      "question": "I'm a startup's first marketer and paid ads are our only channel. How do I grow from here?",
+      "guest": "Stefan Manojlović",
+      "role": "Head of Marketing, Snitcher",
+      "bio": "Almost a decade in tech across legal, sales and marketing. Joined Snitcher as its third hire and built marketing beyond paid ads.",
+      "url": "https://www.youtube.com/watch?v=dInZfzGdpxI",
+      "take": "Get your data points in first. Data wins arguments, and winning them earns you the budget to experiment.",
+      "example": {
+        "name": "Snitcher",
+        "what": "Bootstrapped go-to-market platform from the Netherlands that tells you which companies visit your website",
+        "facts": [
+          "Competes with rivals that have far bigger sales teams and budgets",
+          "Paid ads were almost its entire inbound when Stefan joined",
+          "Social impressions went from about 20K to 400–600K a month in six months",
+          "Sign-ups crediting AI search went from 1 in 15 to 1 in 3 in two months"
+        ]
+      },
+      "playbookTitle": "How Stefan grew Snitcher beyond paid ads",
+      "playbookIntro": "The order he described, from first week to running the function.",
+      "playbook": [
+        {
+          "step": "Get tracking in",
+          "detail": "Dashboards and basic metrics, so every channel and experiment can be compared."
+        },
+        {
+          "step": "Define the ICP",
+          "detail": "Two years of won deals from Stripe and HubSpot: who buys, who stays, who churns."
+        },
+        {
+          "step": "Score and tier",
+          "detail": "A+ to D tiers, and judge marketing on qualified sign-ups."
+        },
+        {
+          "step": "Grab brand quick wins",
+          "detail": "G2 reviews and awards, social posts, customer advocacy."
+        },
+        {
+          "step": "Build the organic engine",
+          "detail": "A content lead, employee advocacy on LinkedIn, blogs and guides."
+        },
+        {
+          "step": "Track AI search",
+          "detail": "A visibility tool plus compulsory self-attribution at sign-up."
+        },
+        {
+          "step": "Split the budget",
+          "detail": "Mostly proven channels, some brand, a slice for experiments."
+        }
+      ],
+      "tools": [
+        {
+          "name": "Stripe and HubSpot",
+          "use": "Won-deal and payment data for building the ICP"
+        },
+        {
+          "name": "G2",
+          "use": "Reviews and quarterly awards as free publicity"
+        },
+        {
+          "name": "Promptwatch",
+          "use": "Tracks how often and how well you show up in AI search vs competitors"
+        },
+        {
+          "name": "Metabase",
+          "use": "Dashboards across sales, revenue and marketing"
+        },
+        {
+          "name": "Segment or Redshift",
+          "use": "Joining data from different tools"
+        },
+        {
+          "name": "Claude with MCP",
+          "use": "Ask questions of your data, like whether a cohort buys better"
+        }
+      ],
+      "title": "How To Start as a First Marketing Hire in 2027",
+      "thumb": "thumbs/ep2.jpg"
+    },
+    {
+      "id": "ep3",
+      "num": 3,
+      "slug": "episode-3",
+      "question": "How do I build a marketing function from scratch?",
+      "guest": "Katya Gubanova",
+      "role": "Leads marketing, Workfully",
+      "bio": "Joined Workfully as its first marketing hire at the start of 2025. Has built marketing functions before, including launching new markets.",
+      "url": "https://youtu.be/JFWVq-HOAPA",
+      "take": "Get comfortable with failing and with not finishing things. That's how you learn what works, and how you stop doubting yourself.",
+      "example": {
+        "name": "Workfully",
+        "what": "AI-native recruitment solution for companies hiring globally",
+        "facts": [
+          "Service-based with a high deal value and long sales cycles, sold to people and talent leaders",
+          "Pre-seed when Katya joined, so little budget",
+          "Her first experiment, an awards ceremony, began as an idea she pitched in her interview",
+          "Its second edition drew talent leaders from across Europe, with Erin Meyer (The Culture Map) speaking"
+        ]
+      },
+      "playbookTitle": "How Katya built marketing at Workfully",
+      "playbookIntro": "The steps she described, from her first weeks onwards.",
+      "playbook": [
+        {
+          "step": "Find what's working",
+          "detail": "Start from the channel the company already relies on. For Workfully, events."
+        },
+        {
+          "step": "Build systems",
+          "detail": "Turn one-off activity into a repeatable process with a higher quality bar."
+        },
+        {
+          "step": "Prioritise against the target",
+          "detail": "Keep what moves this quarter's goal; kill or park the rest."
+        },
+        {
+          "step": "Agree attribution",
+          "detail": "Sort out who gets credit with sales, or prove value another way."
+        },
+        {
+          "step": "Run a bold experiment",
+          "detail": "Own it, including if it fails."
+        },
+        {
+          "step": "Build brand into everything",
+          "detail": "Every revenue initiative should also make you memorable."
+        },
+        {
+          "step": "Hand busywork to AI",
+          "detail": "Brand guideline files plus an agent for sales assets."
+        }
+      ],
+      "tools": [
+        {
+          "name": "Figma",
+          "use": "How sales one-pagers used to be designed"
+        },
+        {
+          "name": "Claude Design",
+          "use": "Next step: assets built on existing designs"
+        },
+        {
+          "name": "An AI agent with brand guideline files",
+          "use": "Now: creates on-brand sales assets on request"
+        },
+        {
+          "name": "LinkedIn",
+          "use": "The company page as the first impression buyers get"
+        }
+      ],
+      "thumb": "thumbs/ep3.jpg"
+    }
+  ],
+  "questions": [
+    {
+      "ep": "ep1",
+      "topic": "basics",
+      "q": "What are AEO and GEO, and how different are they from SEO?",
+      "a": "Not massively different. SEO used to mean getting your website to the top of Google's ten blue links so people would click through. Since Google added AI Overviews and people started using ChatGPT and Claude, the goal is getting your brand into the three-to-five company shortlist these tools recommend.",
+      "points": [
+        "AI tools want to keep people on their platform, the same way LinkedIn penalises posts with links. Fewer clicks reach your site.",
+        "Buyers make a shortlist, share it with their team, then come back days or months later by typing your brand name or going straight to your site.",
+        "That makes results much harder to track. Sites get less traffic overall and more branded search and direct traffic."
+      ],
+      "quote": "The whole game now is getting your brand recommended.",
+      "example": "A buyer asks ChatGPT for options, makes a shortlist, shares it in Slack with their leadership team, then types your brand name into Google weeks later. Your analytics never see where it started."
+    },
+    {
+      "ep": "ep1",
+      "topic": "fit",
+      "q": "I'm the only marketer and the founder says \"we want SEO\". What do I do first?",
+      "a": "Work out whether SEO is actually a smart bet, and advise the founder honestly. SEO is a demand collection channel: it works when people already know your kind of product exists and are actively searching for it.",
+      "points": [
+        "Check people know your category exists and actively search for it",
+        "Check leadership can wait around 90 days for inbound leads",
+        "If either is a no, recommend paid media, outbound or education first"
+      ],
+      "quote": "If SEO is gonna be a sound bet, people need to know your offer exists and be actively searching for it.",
+      "example": "A startup building a tool to get whole exec teams posting on LinkedIn had no search demand, because nobody knew the category existed. Sam told them to invest in LinkedIn content, podcasts and YouTube first."
+    },
+    {
+      "ep": "ep1",
+      "topic": "fit",
+      "q": "Do I need a strong brand for SEO to work?",
+      "a": "It helps a lot, especially in AI search. A strong brand is an unfair moat: say \"CRM\" and people think HubSpot, Salesforce, Pipedrive. Those brands get into the shortlist without search doing anything. You don't need to be that big, but brand equity always makes search easier.",
+      "points": [
+        "Brand gets you into the shortlist without search doing any work",
+        "You don't need to be huge, but brand equity always helps"
+      ],
+      "quote": "Go back ten years and build a brand.",
+      "example": "Say \"CRM\" and buyers think HubSpot, Salesforce and Pipedrive. Those brands invested for years and now sit in every consideration set."
+    },
+    {
+      "ep": "ep1",
+      "topic": "fit",
+      "q": "Would a well-known brand get quicker wins?",
+      "a": "Definitely. Most of Sam's advice is aimed at startups and smaller companies because that's where he gets most tactical, but an established brand has a head start.",
+      "points": [],
+      "quote": "I have a lot of love for start ups being a bootstrap company myself.",
+      "example": "Sam's advice is built for startups and smaller companies. Breaking B2B is bootstrapped, and he's used the same tactics on his own company as well as for clients."
+    },
+    {
+      "ep": "ep1",
+      "topic": "research",
+      "q": "There's demand and we're ready. What's the very first thing I do?",
+      "a": "Customer research, before any SEO or AI search tactic. Collect everything that can inform your messaging and positioning.",
+      "points": [
+        "Sales, demo and prospecting calls. Record them with a tool like Fathom, Gong or Fireflies and connect it to Claude so you can query them.",
+        "Talk to about ten recently won customers and some recently churned ones. Long-term customers already love you, so they're too biased to be useful.",
+        "Ask them: what problem did you have, what was it costing you, what made you look for a solution, why us over competitors, who else did you look at, what nearly stopped you, and how would you describe us in your own words?",
+        "Pull in anything else you have: product knowledge base, support tickets, competitor battle cards."
+      ],
+      "quote": "Nothing should start before you've got your customer research in order.",
+      "example": "Sam no longer digs through transcripts by hand. He connects the call recorder to Claude and asks it for the top pain points and the words customers use from recent calls."
+    },
+    {
+      "ep": "ep1",
+      "topic": "research",
+      "q": "Is building that research my job, or do I ask the company for it?",
+      "a": "In a small company, it's yours. Treat it as your own knowledge base and keep adding to it. If you know your customers' three most expensive problems, why they choose you, your top competitors and the exact words customers use, it improves all your marketing, not just SEO: your messaging, your ads, your website.",
+      "points": [
+        "Know your customers' three most expensive problems and what happens if they don't fix them",
+        "Know why they choose you, and your top three to five competitors",
+        "Capture the exact words they use for the pain and for you"
+      ],
+      "quote": "I just steal from other people.",
+      "example": "Breaking B2B's headline, \"SaaS AI SEO for revenue, not vanity\", came straight from prospects on calls complaining about traffic and vanity metrics."
+    },
+    {
+      "ep": "ep1",
+      "topic": "keywords",
+      "q": "How do I work out what my customers search for?",
+      "a": "Build a money keyword (or money prompt) matrix. It's four columns, and your customer research fills most of it.",
+      "points": [
+        "Column 1: every way a customer refers to your offer",
+        "Column 2: money verticals you've sold well into, with the problem, motivation and budget",
+        "Column 3: competitors that come up on sales calls constantly",
+        "Column 4: your customers' jobs to be done and struggling moments",
+        "Combine the columns into long-tail money keywords and prompts for buyers in market now"
+      ],
+      "quote": "Good news is we don't have to think that hard.",
+      "example": "For Fibbler: LinkedIn ads attribution tool, software and platform; SaaS and B2B marketing teams; Dreamdata, HockeyStack, ZenABM and Factors; and proving to leadership that LinkedIn ads drive pipeline."
+    },
+    {
+      "ep": "ep1",
+      "topic": "keywords",
+      "q": "How do I find all the ways people describe my product, beyond my own data?",
+      "a": "Start with what people actually call you on calls, then run the matrix through an SEO tool like Ahrefs, Semrush or DataForSEO to check what's being searched.",
+      "points": [
+        "List every name customers use for your offer on calls",
+        "Run the list through Ahrefs, Semrush or DataForSEO"
+      ],
+      "quote": "Just list every way that someone can call your offer or a solution.",
+      "example": "For his own agency, people might say SaaS SEO company, agency or contractor, or AI SEO agency or specialist. Every variant goes on the list."
+    },
+    {
+      "ep": "ep1",
+      "topic": "keywords",
+      "q": "Jobs to be done: the company's, or the person buying?",
+      "a": "The person you're selling to. Fibbler sells to B2B marketers, and their job is proving to leadership that LinkedIn ads are working and influencing pipeline.",
+      "points": [],
+      "quote": "I'm talking about the job to be done of your target customer.",
+      "example": "Fibbler's buyers are B2B marketers. Their job to be done is proving to leadership that LinkedIn ads are working and influencing pipeline."
+    },
+    {
+      "ep": "ep1",
+      "topic": "priorities",
+      "q": "I've got a long list of searches. Which do I go after first?",
+      "a": "Start with low difficulty, high buying intent. Broad category searches like \"best LinkedIn ads attribution tools\" are worth going after, but they're long-term bets: you'll need authority, backlinks and brand mentions before you rank.",
+      "points": [
+        "Filter your list by low keyword difficulty and high buying intent",
+        "Start with competitor searches: alternatives, pricing, reviews, \"X vs us\"",
+        "Accept low search volume if the searchers are ready to buy",
+        "Still go after broad category terms, knowing they're long-term bets"
+      ],
+      "quote": "I'd much rather have thirty, forty people searching for this a month that have good buying intent.",
+      "example": "Fibbler's \"ZenABM alternatives\" page targets a search with just 20 to 50 searches a month, but from buyers comparing tools. \"Best LinkedIn ads attribution tools\" is the slower, bigger bet."
+    },
+    {
+      "ep": "ep1",
+      "topic": "pages",
+      "q": "I've picked a search. How do I know what page to build?",
+      "a": "Search it yourself on Google and ChatGPT and see what shows up. Whatever is ranking or being cited (a landing page, a comparison page, a listicle) is the type of page you need. No need to reinvent the wheel.",
+      "points": [
+        "Then make yours more helpful and authoritative than what's there, using data only you have: sales call insights, your own learnings and research.",
+        "With an SEO tool you can ask AI to assess the results, tell you the page type, and draft a first version from the gaps in the top three pages.",
+        "Big, well-funded companies often avoid comparison pages over legal worries, or build them badly. That's your opening."
+      ],
+      "quote": "A lot of what we see is reverse engineering.",
+      "example": "Search \"Dreamdata alternatives\" on Google or ChatGPT and you'll see listicles like \"We reviewed the best Dreamdata alternatives\". That tells you to build a listicle."
+    },
+    {
+      "ep": "ep1",
+      "topic": "pages",
+      "q": "What does a good comparison page actually look like?",
+      "a": "Sam screen-shared Fibbler's ZenABM alternatives page. Top to bottom:",
+      "points": [
+        "The money keyword in the URL (/blog/zenabm-alternatives) and in the page's single H1 heading",
+        "Published date, then a short summary. AI tools pull snippets, not whole pages.",
+        "A mini comparison table, then a \"why trust us\" section with social proof",
+        "What the competitor is and who it suits",
+        "A full comparison table: tool, best for, core strength, rating, pricing. ChatGPT often pulls from structured tables like this.",
+        "The roundup: your tool first with a product screenshot or GIF, where you're a good and poor fit, then an equally fair review of every other tool",
+        "An FAQ section at the bottom"
+      ],
+      "quote": "It's very important that you do a fair review and comparison.",
+      "example": "Fibbler's page at /blog/zenabm-alternatives now ranks well and shows up often in AI tools when people ask for ZenABM alternatives."
+    },
+    {
+      "ep": "ep1",
+      "topic": "pages",
+      "q": "Where do the FAQ questions come from?",
+      "a": "Real data, never guesses. Your sales calls (what prospects ask about you and the competitor), review sites like G2, Capterra and Software Advice (Clutch for service businesses), Reddit and peers.",
+      "points": [
+        "Sales calls: what prospects ask about you and the competitor",
+        "Review sites: G2, Capterra, Software Advice, or Clutch for services",
+        "Reddit, peers and crowdsourced questions"
+      ],
+      "quote": "As long as it's kind of real live data that's actually accurate.",
+      "example": "On Fibbler's ZenABM page, the FAQs tackle real concerns buyers raise about the competitor."
+    },
+    {
+      "ep": "ep1",
+      "topic": "offsite",
+      "q": "What changes when I want to show up in ChatGPT and Claude, not just Google?",
+      "a": "For competitive searches, your own pages aren't enough. Once you've built the bottom-of-funnel pages, you need off-page work: getting your brand mentioned on other sites.",
+      "points": [
+        "Build your bottom-of-funnel pages first",
+        "Google leans on backlinks: other sites linking to you",
+        "AI tools care more about consistent brand mentions in trusted, relevant sources",
+        "Find the sources AI answers cite for your money searches and work to get mentioned there"
+      ],
+      "quote": "Tools like ChatGPT actually work more off mentions.",
+      "example": "Fibbler now appears in Google's AI Overview for \"best LinkedIn ads attribution tools\". The cited sources include Fibbler's own article and a competitor's roundup that lists Fibbler second."
+    },
+    {
+      "ep": "ep1",
+      "topic": "offsite",
+      "q": "How do I get other sites, even competitors, to mention us?",
+      "a": "Outreach that does the opposite of everyone else. When Breaking B2B wasn't being recommended, Sam listed every competitor that had its own roundup article and contacted them personally.",
+      "points": [
+        "Find the founder, editor or writer on LinkedIn and send a very short connection note, something like \"had a weird idea for your website, are you against a quick chat?\"",
+        "Then send a Loom video with their article in the background.",
+        "Ask whether they'd be completely against adding you, with your write-up already done so there's no work on their side.",
+        "Offer equal value back: a spot in one of your articles, a LinkedIn shoutout, a podcast invite.",
+        "Most of his direct competitors said yes. The person you reach is usually a marketer who knows how the game works."
+      ],
+      "quote": "What's everyone else doing? And I wanna do the complete opposite.",
+      "example": "When Breaking B2B wasn't being recommended, Sam listed every competitor with a roundup article and contacted them this way. Most of his direct competitors agreed to add him."
+    },
+    {
+      "ep": "ep1",
+      "topic": "leadership",
+      "q": "What if my founder objects to reaching out to competitors?",
+      "a": "Show, don't argue. Have them type one of your money searches into ChatGPT or Google and look at who's recommended. Ask whether a buyer is likely to book a demo with you. Show them the sources the answer pulls from, explain that being in those sources is one piece of the puzzle, then let them decide.",
+      "points": [
+        "Type a money search into ChatGPT or Google together",
+        "Ask whether a buyer would book a demo with you right now",
+        "Show which sources the answer pulls from",
+        "Explain it's one piece of the puzzle, then let them decide"
+      ],
+      "quote": "Do you want us to start being recommended to buyers or not? It's up to you. You make the call.",
+      "example": "For Fibbler, the AI answer for \"best LinkedIn ads attribution tools\" pulled from a competitor's roundup that listed Fibbler, which made the case for outreach on its own."
+    },
+    {
+      "ep": "ep1",
+      "topic": "offsite",
+      "q": "Do review sites matter?",
+      "a": "Yes, especially for software. AI answers often cite G2, Capterra, Software Advice or Clutch alongside your site and competitors' sites.",
+      "points": [
+        "Be active on the review sites that matter in your niche.",
+        "Keep your positioning identical everywhere (who you're for, who you're not for, pricing, features) on your site, external sites and review sites.",
+        "Collect testimonials and reviews every week."
+      ],
+      "quote": "You're active on these review sites and your positioning is consistent.",
+      "example": "Search for software in ChatGPT and the cited sources are often your own site, competitors' sites, and review sites like G2 or Capterra."
+    },
+    {
+      "ep": "ep1",
+      "topic": "offsite",
+      "q": "What about Reddit and LinkedIn? Do AI tools pull from social?",
+      "a": "Sam's observation, which he's open about being his own: Reddit used to be cited by ChatGPT a lot and seems to be less so now. It's still worth being there if your ideal customers are. He hasn't seen LinkedIn cited for high buying intent searches, and thinks it shows up more for informational \"how to\" questions. YouTube transcripts do sometimes get pulled in.",
+      "points": [
+        "Reddit: cited less by ChatGPT than before, but still worth it if your ICP is there",
+        "LinkedIn: rarely cited for high buying intent searches, in his experience",
+        "YouTube: transcripts sometimes get pulled in"
+      ],
+      "quote": "Maybe that's just me.",
+      "example": "When Sam searches for software for a specific need, for alternatives or for comparisons, he's never seen LinkedIn pulled in as a source."
+    },
+    {
+      "ep": "ep1",
+      "topic": "leadership",
+      "q": "So is the rest just add-ons to the basics?",
+      "a": "Pretty much. Sam's recap of everything they did for Fibbler: work out what buyers search for, build best-in-class pages for those searches, run outreach to get featured in the sources Google and AI tools pull from.",
+      "points": [
+        "Plus one more habit: refresh your money pages every three to four months. It keeps them ranking on Google, and LLMs favour fresh, updated data."
+      ],
+      "quote": "LLMs like ChatGPT love fresh, unique, updated data.",
+      "example": "Fibbler went from no SEO to 15%+ of its leads, pipeline and sign-ups from SEO and AI search using exactly these steps."
+    },
+    {
+      "ep": "ep2",
+      "topic": "starting",
+      "q": "You joined as the first marketer and paid ads were the only channel. Where did you start?",
+      "a": "Before adding any channels, Stefan built the foundation: tracking and a clear ICP. The challenge was growing beyond paid ads without cutting spend or losing the trial sign-ups paid was bringing in.",
+      "points": [
+        "Get tracking in place for experiments and channels",
+        "Work with sales to define the ICP",
+        "Keep the working channel running while you build",
+        "Without data you can't judge a channel, or win the trust to move budget"
+      ],
+      "quote": "Without having those data points, there's no way you can see if an experiment went well.",
+      "example": "Snitcher had a technical founder, a head of commercial covering sales and support, and paid ads bringing in almost all trial sign-ups."
+    },
+    {
+      "ep": "ep2",
+      "topic": "icp",
+      "q": "How do I work out our ICP, and where does the data come from?",
+      "a": "Use what you already have. Snitcher's head of commercial started by going through invoices and customer calls to find the key objections, good-fit moments and bad-fit moments, then turned that into a scoring chart.",
+      "points": [
+        "Start with invoices and customer calls: objections, good-fit and bad-fit moments",
+        "Pull won deals from Stripe and your CRM, and check who stayed and paid",
+        "Keep it to a few fields: company size, industry, sales team size, tech stack"
+      ],
+      "quote": "A company size between 11 and 200 is six times more likely to pay than one that's 5,000 or bigger.",
+      "example": "Companies with 11 to 200 employees were about six times more likely to pay than those with 5,000+, so Snitcher stopped targeting ads at big companies."
+    },
+    {
+      "ep": "ep2",
+      "topic": "icp",
+      "q": "Once we have a scoring system, how do we use it?",
+      "a": "Snitcher tiers every sign-up from A+ to D, and marketing is judged on qualified sign-ups, not just sign-ups or conversions. Each tier gets its own job, an approach Stefan picked up from a growth leader at Clay.",
+      "points": [
+        "A+ and engaged: call them today.",
+        "B: watch for intent before deciding.",
+        "C: nurture them, they may pay later.",
+        "D: automation only, or exclude them from ads."
+      ],
+      "quote": "We judge ourselves on qualified signups.",
+      "example": "A European B2B startup of around 200 people, using HubSpot, with a sales team that can't attribute its leads, is an A+ for Snitcher."
+    },
+    {
+      "ep": "ep2",
+      "topic": "brand",
+      "q": "What quick wins can I go for while building the bigger stuff?",
+      "a": "Go for quick wins that prove brand matters. Demand capture alone, like ads on competitor searches, only reaches people who already know they have the problem.",
+      "points": [
+        "Keep demand capture running",
+        "Start posting on social and putting out content",
+        "Run customer advocacy and review campaigns",
+        "Watch direct and organic sign-ups"
+      ],
+      "quote": "You are always going to have salespeople or leaders questioning the ROI on your brand efforts.",
+      "example": "Snitcher's ads targeted searches like \"competitor vs Snitcher\" and competitor pricing. As brand work ramped up, trial sign-ups from direct and organic sources rose."
+    },
+    {
+      "ep": "ep2",
+      "topic": "channels",
+      "q": "How do I get customers talking about us?",
+      "a": "Snitcher leaned on G2. Its quarterly reports and badges are free publicity every three months, which matters when you're bootstrapped against competitors with many times your budget.",
+      "points": [
+        "Run review campaigns with customers",
+        "Treat G2's quarterly reports as a publicity moment",
+        "Bundle wins into video and social content"
+      ],
+      "quote": "You just got free publicity every three months.",
+      "example": "Snitcher turned G2 awards like Leader and Best Usability into video and social content, competing with rivals that have far bigger budgets."
+    },
+    {
+      "ep": "ep2",
+      "topic": "stakeholders",
+      "q": "How do I make the case for organic to leadership when paid has clear ROI?",
+      "a": "Earn trust first. Stefan got paid ads delivering consistently before asking for brand and content investment. Then he hired a content lead, because one person can't run brand strategy, ads and content at once.",
+      "points": [
+        "Get paid ads delivering consistently before asking for brand budget",
+        "Hire someone whose whole focus is content",
+        "Track direct, organic and self-reported sign-ups alongside ads"
+      ],
+      "quote": "I'm not gonna say here's a direct correlation.",
+      "example": "In six months, social impressions went from about 20K to 400–600K a month. Sign-ups from ads rose without the ads changing, while ads became a smaller share of total sign-ups."
+    },
+    {
+      "ep": "ep2",
+      "topic": "channels",
+      "q": "What organic channels should we actually run?",
+      "a": "When anyone can publish content, consistency and a memorable point of view become the edge. Snitcher's organic engine has three parts, plus a newsletter they've just started.",
+      "points": [
+        "Employee advocacy on LinkedIn, without pushing clicks",
+        "Blogs, guides and playbooks further down the funnel",
+        "AI search tracking to find gaps",
+        "A newsletter as owned media"
+      ],
+      "quote": "Anyone can do it.",
+      "example": "Six people at Snitcher each post 10 to 15 times a month on LinkedIn, led by their content lead."
+    },
+    {
+      "ep": "ep2",
+      "topic": "channels",
+      "q": "How do I track whether we show up in AI search?",
+      "a": "Stefan uses an AI search visibility tool (Promptwatch) that compares how often you appear, and how positively, against competitors and shows gaps in your content. He says that within two months of this work they ranked top among their competitors for both.",
+      "points": [
+        "Use a visibility tool to compare appearance and sentiment against competitors",
+        "Fix the gaps it finds in your content and site",
+        "Make \"how did you hear about us?\" compulsory at sign-up"
+      ],
+      "quote": "Buy a tool like that, analyze your website, compare yourself against your competitors and start going ham on that.",
+      "example": "Snitcher's sign-ups crediting AI search went from 1 in 15 to 1 in 3 in two months."
+    },
+    {
+      "ep": "ep2",
+      "topic": "channels",
+      "q": "What's the point of a newsletter for a B2B company?",
+      "a": "Owned media. Most companies in a category say the same things, so your own voice and point of view is what makes you memorable. Snitcher launched a general newsletter and isn't using it to sell yet.",
+      "points": [
+        "Start with one general newsletter",
+        "Don't use it to sell yet",
+        "Split into audience-specific versions as you grow"
+      ],
+      "quote": "Your own point of view is the thing that people care about now.",
+      "example": "Snitcher sells to companies using the product, agencies running it for clients, and data buyers. The plan is a version of the newsletter for each."
+    },
+    {
+      "ep": "ep2",
+      "topic": "stakeholders",
+      "q": "How do I keep everyone happy and still do the marketing I think is right?",
+      "a": "Use data, not opinion. If it's your opinion against the founder's, you're stuck. Your ICP, scoring and target audiences tell you why to do something, and why to say no. Trying to please everyone dilutes your message.",
+      "points": [
+        "Back proposals with ICP and scoring data, not opinion",
+        "Use that data to say no",
+        "Do other teams' quick asks first",
+        "Split time roughly 60% core work, 20% experiments, 20% ad hoc"
+      ],
+      "quote": "You don't have to appease everyone.",
+      "example": "In each six-week cycle, Stefan clears other stakeholders' requests first, like a quick campaign for the head of customer success, then gets left alone to do his own work."
+    },
+    {
+      "ep": "ep2",
+      "topic": "experiments",
+      "q": "What's something you tried that flopped?",
+      "a": "Every marketer has wasted money on something. The lesson is to weigh each new bet against what a proven channel would return for the same money.",
+      "points": [
+        "Run a post-mortem when an experiment flops",
+        "Compare it with what the same spend would do in a proven channel",
+        "Prefer building your own audience, like webinars, over expensive sponsorships for now"
+      ],
+      "quote": "Why did we even do that?",
+      "example": "Early on, Snitcher spent about 10K sponsoring a digital conference and got nothing. The same money in Google Ads, which they hadn't even maxed out, would have brought in more."
+    },
+    {
+      "ep": "ep2",
+      "topic": "experiments",
+      "q": "How do I balance doubling down on what works with trying new things?",
+      "a": "Separate the budget so proven channels keep running and there's always room to test things whose effects are hard to track.",
+      "points": [
+        "Ring-fence money for always-on channels",
+        "Set aside a share for brand",
+        "Keep a slice for experiments you can't easily track",
+        "Tie revenue to channels as you test them"
+      ],
+      "quote": "In the end, you were still a revenue function.",
+      "example": "His illustration: about 60% on always-on, optimised spend, 20% on brand, and the rest on experiments like bigger campaigns or events."
+    },
+    {
+      "ep": "ep2",
+      "topic": "starting",
+      "q": "When can a new marketer start pitching experiments to leadership?",
+      "a": "Early on, go for quick wins, and set up dashboards and basic metrics from day one, even simple ones like ad impressions and click-through rate. After a few months you can show what improved and what didn't.",
+      "points": [
+        "If the founder's favourite channel proves itself, they're happy and you get budget for something new.",
+        "If it doesn't, you get the money to fix it."
+      ],
+      "quote": "Data wins arguments for you.",
+      "example": "If the founder's favourite channel proves itself, they're happy and fund something new. If it doesn't, they fund the fix."
+    },
+    {
+      "ep": "ep2",
+      "topic": "ai",
+      "q": "How would I build a single source of truth for marketing data today?",
+      "a": "A tech startup usually already has product analytics, Stripe and a CRM. Between them, that's everything. Snitcher's head of sales, who isn't an engineer, built their dashboards in Metabase with Claude's help.",
+      "points": [
+        "Start from product analytics, Stripe and your CRM",
+        "Join the data with Segment or Redshift, with buy-in from its owners",
+        "Build dashboards in Metabase with Claude's help",
+        "Let anyone query it through Claude via MCP"
+      ],
+      "quote": "Even if you can't yourself, Claude will tell you.",
+      "example": "Snitcher's head of sales, who isn't an engineer, built the dashboards. Now anyone can ask whether a cohort buys better or shows signs of expanding."
+    },
+    {
+      "ep": "ep2",
+      "topic": "career",
+      "q": "How much does showing what I build with AI matter for my career?",
+      "a": "A lot. Hiring managers now ask every candidate what they've done with AI. Stefan agrees with a take going around that marketers need a GitHub: if you're a generalist, you need to show what you can build.",
+      "points": [
+        "Keep a record of what you build at work, and experiment on side projects too.",
+        "Keep a human in the loop to check the work.",
+        "He'd rather hire someone who learns fast and changes their mind than an expert stuck in their ways."
+      ],
+      "quote": "You need to show a differentiator of how you build and how you approach things.",
+      "example": "If Stefan walked into an interview now, he'd point to websites built from scratch, migrations, data work and automated lifecycle journeys."
+    },
+    {
+      "ep": "ep2",
+      "topic": "career",
+      "q": "How important is working at the right company?",
+      "a": "Work out what matters to you first: money, people, learning or growth. Stefan joined a bootstrapped startup because he wanted the scaling journey he'd never done.",
+      "points": [
+        "Early and mid-career, learn as much as you can and try different things.",
+        "A company that doesn't let you use modern AI tools will leave you behind fast. He admits that's an exaggeration, but it'll make your next job harder to get."
+      ],
+      "quote": "Don't be a lifer in an organization.",
+      "example": "After working at enterprises and Series A and B startups, Stefan chose a bootstrapped startup because he'd never been part of a scaling journey."
+    },
+    {
+      "ep": "ep3",
+      "topic": "starting",
+      "q": "What does marketing look like when you're the first hire?",
+      "a": "Katya joined Workfully as its first marketing hire. There had been marketing managers and initiatives before her, but no systems. It was the earliest-stage startup she'd joined.",
+      "points": [
+        "Expect some past initiatives but no systems",
+        "Your job is to organise what exists and build processes"
+      ],
+      "quote": "You just have to organize things. You have to build systems.",
+      "example": "Elsewhere, building from scratch had meant launching a new market for Katya. At Workfully it meant organising what existed."
+    },
+    {
+      "ep": "ep3",
+      "topic": "starting",
+      "q": "What's the first thing I should look at?",
+      "a": "Look for the channel that's already working or being tested. At Workfully that was events. A service with a high deal value has to earn trust before anyone buys, and a paid campaign won't do that. Events let you build relationships in person.",
+      "points": [
+        "Find the channel the company already invests in",
+        "Audit past work and its quality",
+        "Build the system: promotion, quality bar, attendee experience, follow-up"
+      ],
+      "quote": "To earn trust, how do you do that? You can't just launch a paid campaign.",
+      "example": "Workfully already ran events. Katya raised the bar on everything, from landing page copy to follow-up emails to hiring a proper photographer."
+    },
+    {
+      "ep": "ep3",
+      "topic": "priorities",
+      "q": "There are a hundred things to do. How do I prioritise?",
+      "a": "Ask leadership what this quarter's main objective and target are. Then check every project against it: keep what contributes, and kill, park or deprioritise the rest. Anything that drives revenue comes first.",
+      "points": [
+        "Ask leadership for this quarter's objective and target",
+        "Check every project against it",
+        "Kill, park or deprioritise what doesn't contribute"
+      ],
+      "quote": "Being okay with not finishing stuff.",
+      "example": "Coming from corporate roles, Katya had to get comfortable leaving work unfinished or imperfect."
+    },
+    {
+      "ep": "ep3",
+      "topic": "leadership",
+      "q": "Will leadership give me clear objectives from day one?",
+      "a": "You can set objectives, but not realistic ones without historical data. You have to test first. Katya had pipeline targets for events, but that raised a hard question.",
+      "points": [
+        "Does revenue from an event count as marketing's or sales', when sales does the outbound to invite people?",
+        "You either fight for your attribution, or accept it and prove your value another way."
+      ],
+      "quote": "You cannot set realistic objectives without historical data supporting it.",
+      "example": "Katya had pipeline targets for events, but sales did the outbound invites, so who got the credit wasn't obvious."
+    },
+    {
+      "ep": "ep3",
+      "topic": "stakeholders",
+      "q": "How do I manage sales, the founder and everyone else?",
+      "a": "Be direct. Raise frustrations and talk them through with the team. Katya's CEO left it to sales and marketing to agree between themselves; no senior figure is going to step in and solve it for you.",
+      "points": [
+        "Raise frustrations when something isn't working",
+        "Agree directly with sales",
+        "Be transparent about what you need"
+      ],
+      "quote": "In an adult conversation, I feel like it's very, very important to be very direct.",
+      "example": "Her CEO's stance was that sales and marketing should figure it out between themselves."
+    },
+    {
+      "ep": "ep3",
+      "topic": "experiments",
+      "q": "How do I get the room to experiment?",
+      "a": "Own the function. As the only marketer, you need leadership to trust you with it, and that means taking accountability when something you proposed fails, then learning and trying something else. A lot depends on the leadership you work with.",
+      "points": [
+        "Ask to be trusted with the function you own",
+        "Take accountability when something you proposed fails",
+        "Learn from it and try something different"
+      ],
+      "quote": "You have to trust me with the function that I own.",
+      "example": "Katya pitched an awards ceremony in her final interview. On day one her CEO asked if she was doing it. It started DIY at pre-seed; its second edition drew talent leaders from across Europe and Erin Meyer, author of The Culture Map."
+    },
+    {
+      "ep": "ep3",
+      "topic": "career",
+      "q": "How can I tell I'm at the right company as a first marketer?",
+      "a": "They give you space to do things beyond what directly feeds the company's targets. Marketers are expected to drive pipeline, but they're also creative people, and that space is where great things happen.",
+      "points": [
+        "You can't always track that kind of work, but you can feel it in how people perceive and remember you."
+      ],
+      "quote": "This little space of creativity is where great things can happen.",
+      "example": "The awards ceremony didn't feed a target directly, but by its second year people and talent leaders were flying in from across Europe for it."
+    },
+    {
+      "ep": "ep3",
+      "topic": "brand",
+      "q": "How do I balance brand with revenue?",
+      "a": "Revenue is the short-term goal; brand is the long-term investment. Day to day, prioritise things that drive revenue, but make everything around them build your brand too.",
+      "points": [
+        "Prioritise revenue-driving work day to day",
+        "Design everything around it to build brand too"
+      ],
+      "quote": "Even when you do growth initiatives, you still have to remember that there's a brand part to it.",
+      "example": "Webinars run for lead generation still shape your brand through the topic, speakers, landing page and format. Most companies' webinars are forgettable."
+    },
+    {
+      "ep": "ep3",
+      "topic": "brand",
+      "q": "How do I convince leadership to invest in brand?",
+      "a": "Show them the real buyer journey. People don't decide on a sales call alone. They see your LinkedIn page, your content and many other touchpoints before they trust you enough to talk.",
+      "points": [
+        "A confusing first impression makes buyers trust you less before sales even gets a chance.",
+        "People want to talk to you because they have a need, but also because they've formed a good impression."
+      ],
+      "quote": "They don't make a decision based off of a sales call solely.",
+      "example": "Your LinkedIn page is often a buyer's first impression. If they can't tell what you do, they trust you less before sales gets a chance."
+    },
+    {
+      "ep": "ep3",
+      "topic": "brand",
+      "q": "If we can invest in one brand thing, what should it be?",
+      "a": "It depends on your stage and budget, but Katya's pick is a good social media and content manager. Social is your business card and first impression. Once that's in place you can build a system for how the brand communicates, and a community from there.",
+      "points": [
+        "Hire a strong social media and content manager",
+        "Build a system for how the brand communicates",
+        "Grow a community from there"
+      ],
+      "quote": "It's like your business card.",
+      "example": "Katya sees social as the first impression people get when they look up your company on LinkedIn, Instagram or TikTok."
+    },
+    {
+      "ep": "ep3",
+      "topic": "ai",
+      "q": "How has AI changed a marketer's day?",
+      "a": "Completely. At the start of 2025, using AI felt like cheating to Katya. The pace of work pushed the team to adopt it fully, and many tasks she used to do herself are now automated.",
+      "points": [
+        "Write brand guidelines and rules into files",
+        "Give them to an agent along with the brief",
+        "Remove request queues that slow other teams down"
+      ],
+      "quote": "It felt like cheating.",
+      "example": "Sales one-pagers went from Figma, to Claude Design on top of existing layouts, to an agent working from brand files."
+    },
+    {
+      "ep": "ep3",
+      "topic": "career",
+      "q": "What would you tell yourself on day one?",
+      "a": "Stop doubting yourself so much. As the only marketer there's nobody to test ideas on, and in niche B2B with long sales cycles there's no easy playbook like influencer codes in B2C.",
+      "points": [
+        "Katya learned to be comfortable with failure. A channel that doesn't work is data that helps you make better decisions next time.",
+        "Failing at everything is a different story, though."
+      ],
+      "quote": "Now I'm so comfortable with failure.",
+      "example": "As the only marketer at a pre-seed startup, every miss felt like the end of the world because she had to prove marketing's impact."
+    },
+    {
+      "ep": "ep3",
+      "topic": "stakeholders",
+      "q": "Everyone has an opinion on marketing. How do I deal with that?",
+      "a": "Remember you were hired for a reason, and don't take marketing advice from people who aren't qualified to give it. But stay open-minded: if an idea isn't crazy, it might be worth considering.",
+      "points": [
+        "Remember you were hired for your expertise",
+        "Consider ideas that aren't crazy",
+        "Don't take suggestions as an insult"
+      ],
+      "quote": "I'm not taking marketing advice from someone who is not qualified.",
+      "example": "Many people see marketing as fun and flashy, just images online, so everyone has an opinion on it."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "SEO",
+      "def": "Search engine optimisation. Getting your site to show up when people search on Google.",
+      "ep": "ep1"
+    },
+    {
+      "term": "AEO",
+      "def": "Answer engine optimisation. Getting your brand recommended in AI answers from tools like ChatGPT, Claude and Google's AI Overviews.",
+      "ep": "ep1"
+    },
+    {
+      "term": "GEO / LLMO",
+      "def": "Generative engine optimisation, LLM optimisation. Other names for roughly the same thing as AEO. Even Sam isn't sure what to call it.",
+      "ep": "ep1"
+    },
+    {
+      "term": "AI Overviews",
+      "def": "The AI-written summary Google shows above its regular search results.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Ten blue links",
+      "def": "Google's classic list of about ten organic results between the ads.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Organic results",
+      "def": "Search results you don't pay for, as opposed to ads.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Demand collection",
+      "def": "Capturing people who are already looking for a solution like yours, rather than creating that interest.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Known category",
+      "def": "A type of product buyers already know exists, so they search for it.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Consideration set",
+      "def": "The shortlist of options a buyer seriously weighs up.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Branded search",
+      "def": "When someone searches your company name directly.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Direct traffic",
+      "def": "Visitors who type your web address straight in, with no link to trace.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Attribution",
+      "def": "Working out which marketing activity led to a lead or sale.",
+      "ep": "ep1"
+    },
+    {
+      "term": "MCP",
+      "def": "Model Context Protocol. A connector that lets an AI tool like Claude pull data straight from another app, such as your call recorder or SEO tool.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Money keyword / money prompt",
+      "def": "A search or AI prompt typed by someone ready to buy what you sell.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Money verticals",
+      "def": "Industries you've historically sold well into, that have the problem, the motivation and the budget.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Jobs to be done",
+      "def": "The task or outcome your customer is trying to achieve, and where they're getting stuck.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Long-tail keyword",
+      "def": "A longer, more specific search with fewer searches but clearer intent, like \"Dreamdata alternatives\".",
+      "ep": "ep1"
+    },
+    {
+      "term": "Buying window",
+      "def": "The period when a buyer is actively evaluating and ready to choose.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Keyword difficulty",
+      "def": "An SEO tool's score for how hard it is to rank for a search.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Search volume",
+      "def": "How many times a month a term is searched.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Bottom of the funnel",
+      "def": "Buyers close to a decision, comparing options rather than learning the basics.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Alternatives page",
+      "def": "A page targeting people searching for alternatives to a competitor.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Listicle",
+      "def": "A list-style article, like \"7 best ZenABM alternatives\".",
+      "ep": "ep1"
+    },
+    {
+      "term": "H1",
+      "def": "The main heading of a web page. One per page.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Authority",
+      "def": "How much Google and AI tools trust your site, built mostly through mentions and links from other sites.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Backlink",
+      "def": "A link to your site from another website.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Brand mention",
+      "def": "Your company named on another site, linked or not. Matters more for AI search.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Off-page SEO",
+      "def": "Work done outside your own website, like earning links and mentions.",
+      "ep": "ep1"
+    },
+    {
+      "term": "Content refresh",
+      "def": "Updating an existing page with fresh information so it keeps ranking.",
+      "ep": "ep1"
+    },
+    {
+      "term": "ARR",
+      "def": "Annual recurring revenue. Yearly subscription revenue.",
+      "ep": "ep1"
+    },
+    {
+      "term": "ICP",
+      "def": "Ideal customer profile. The type of company most likely to buy from you, stay and pay more.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Demand capture",
+      "def": "Marketing to people already looking for a solution, like ads on competitor searches.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Demand generation",
+      "def": "Creating interest among people who don't yet know they need you.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Problem-aware",
+      "def": "A buyer who knows they have the problem your product solves.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Customer advocacy",
+      "def": "Getting existing customers to speak for you, through reviews, testimonials and case studies.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Employee advocacy",
+      "def": "Your team posting on their own social profiles about the industry and the business.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Lead scoring",
+      "def": "Giving each lead points based on how well they fit your ICP, so the best get attention first.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Qualified sign-up",
+      "def": "A sign-up from a company that fits your ICP, rather than any sign-up at all.",
+      "ep": "ep2"
+    },
+    {
+      "term": "PLG",
+      "def": "Product-led growth. Users try and buy through the product itself with little or no sales contact.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Self-attribution",
+      "def": "Asking new sign-ups directly how they heard about you.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Churn",
+      "def": "Customers who stop paying or cancel.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Owned media",
+      "def": "Channels you control, like your newsletter, blog or website.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Retargeting",
+      "def": "Showing ads to people who've already visited your site or engaged with you.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Thought leadership ads",
+      "def": "Paid promotion of posts that share expertise or a point of view, not a sales pitch.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Post-mortem",
+      "def": "A review after something ends, especially a failure, to work out what to learn.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Generalist",
+      "def": "A marketer who can work across many areas rather than one specialism.",
+      "ep": "ep2"
+    },
+    {
+      "term": "Human in the loop",
+      "def": "A person checks and approves what AI produces before it's used.",
+      "ep": "ep2"
+    },
+    {
+      "term": "ACV",
+      "def": "Annual contract value. How much a customer pays per year on average.",
+      "ep": "ep3"
+    },
+    {
+      "term": "Sales cycle",
+      "def": "How long it takes from first contact to a signed deal.",
+      "ep": "ep3"
+    },
+    {
+      "term": "Pipeline",
+      "def": "Potential deals in progress that could turn into revenue.",
+      "ep": "ep3"
+    },
+    {
+      "term": "OKRs",
+      "def": "Objectives and key results. A way companies set goals and measure progress.",
+      "ep": "ep3"
+    },
+    {
+      "term": "Sales enablement",
+      "def": "Giving sales the materials and information they need to sell, like one-pagers.",
+      "ep": "ep3"
+    },
+    {
+      "term": "Pre-seed",
+      "def": "A startup's earliest funding stage, usually before a first major investment round.",
+      "ep": "ep3"
+    }
+  ],
+  "upcoming": [
+    "How do I start running paid ads for a B2B company?",
+    "I know my ideal customer. How do I explain why they should choose us?",
+    "How do I get people to know, remember and trust my company?",
+    "How do I explain our product's value so customers actually get it?",
+    "How do I start marketing my B2B company on Reddit?",
+    "How do I start creating social media content for a B2B company?",
+    "How do I decide what marketing to do first?",
+    "How do I get people interested in my SaaS product?"
+  ],
+  "compare": [
+    {
+      "slug": "compare-first-move",
+      "q": "What's the first thing you do in a new marketing role?",
+      "common": "All three start by understanding before doing. None of them opens with tactics.",
+      "diff": "Sam questions whether the channel makes sense at all. Stefan builds the measurement that will judge every channel. Katya starts from what already works and makes it better. One checks the direction, one builds the scoreboard, and one improves what's already there.",
+      "fit": [
+        [
+          "Your founder has already picked a channel for you",
+          "Start like Sam: sanity-check it before committing."
+        ],
+        [
+          "Nobody can tell you what's working",
+          "Start like Stefan: tracking and ICP first."
+        ],
+        [
+          "Something is already working, just messily",
+          "Start like Katya: systemise it and raise the bar."
+        ]
+      ],
+      "takes": [
+        {
+          "ep": "ep1",
+          "head": "Check it's even the right channel",
+          "how": "Before doing any SEO, Sam advises the founder on whether it's a smart bet. Then, before any tactic, he does customer research.",
+          "steps": [
+            "Ask whether people already know your category exists and search for it",
+            "Check whether leadership can wait around 90 days for inbound leads",
+            "If not, recommend paid media, outbound or education first",
+            "If yes, start with customer research before touching keywords"
+          ],
+          "example": "A startup building a tool to get whole exec teams posting on LinkedIn had no search demand, because nobody knew the category existed. Sam told them to invest in LinkedIn content, podcasts and YouTube first.",
+          "quote": "If SEO is gonna be a sound bet, people need to know your offer exists and be actively searching for it."
+        },
+        {
+          "ep": "ep2",
+          "head": "Get the data points in",
+          "how": "Stefan's first job was tracking and defining the ICP, so he could judge channels and earn the trust to move money around.",
+          "steps": [
+            "Set up tracking for experiments and channels",
+            "Work with sales to define who the ideal customer is",
+            "Keep the working channel (paid ads) running while you build",
+            "Only then start testing new channels against it"
+          ],
+          "example": "At Snitcher, paid ads were almost the entire inbound. He needed proof before anyone would let him shift budget away from the one channel that worked.",
+          "quote": "Without having those data points, there's no way you can see if an experiment went well."
+        },
+        {
+          "ep": "ep3",
+          "head": "Find what's already working and systemise it",
+          "how": "Katya started from the channel the company already relied on and built the missing system around it.",
+          "steps": [
+            "Identify the channel the company is already investing in",
+            "Audit what's been done before and its quality",
+            "Build the process: promotion, quality bar, attendee experience, follow-up",
+            "Raise the standard on every detail"
+          ],
+          "example": "Workfully already ran events, which suited a high-value service that needs trust. Katya rebuilt everything around them, from landing page copy to follow-up emails to hiring a proper photographer.",
+          "quote": "You just have to organize things. You have to build systems."
+        }
+      ]
+    },
+    {
+      "slug": "compare-know-customer",
+      "q": "How do you work out who your customer really is?",
+      "common": "Sam and Stefan both go to real evidence, and both look at recently won and churned customers, not long-term fans.",
+      "diff": "Sam goes for the words: what customers say, the problems they describe and the alternatives they considered. Stefan goes for the numbers: which kinds of company actually pay and stay. Sam's output shapes messaging and keywords; Stefan's shapes targeting and lead priority.",
+      "fit": [
+        [
+          "You need messaging, keywords or page copy",
+          "Do it Sam's way: calls and interviews."
+        ],
+        [
+          "You need to decide who to target and who to ignore",
+          "Do it Stefan's way: won-deal and payment data."
+        ],
+        [
+          "You can do both",
+          "Use Stefan's data to pick who to interview, then Sam's questions to learn their language."
+        ]
+      ],
+      "takes": [
+        {
+          "ep": "ep1",
+          "head": "Talk to them",
+          "how": "Sam builds a customer knowledge base from conversations, and keeps adding to it.",
+          "steps": [
+            "Pull insights from sales, demo and prospecting calls via Fathom, Gong or Fireflies connected to Claude",
+            "Interview around ten recently won and recently churned customers",
+            "Ask: what problem did you have, what did it cost you, why us, who else did you look at, what nearly stopped you?",
+            "Capture how they describe you in their own words"
+          ],
+          "example": "Breaking B2B's own headline, \"SaaS AI SEO for revenue, not vanity\", came straight from prospects on calls complaining about traffic and vanity metrics.",
+          "quote": "A lot of folks make the mistake of interviewing like long term customers, but the problem is they're way too biased."
+        },
+        {
+          "ep": "ep2",
+          "head": "Read the numbers",
+          "how": "Stefan's team built the ICP from real buying and payment data, then turned it into a scoring system.",
+          "steps": [
+            "Pull two years of won deals from Stripe and HubSpot",
+            "Check who kept paying and who churned or stopped paying",
+            "Boil it down to a few fields: company size, industry, sales team size, tech stack",
+            "Score every sign-up from A+ to D and give each tier a job"
+          ],
+          "example": "Companies with 11 to 200 employees turned out to be six times more likely to pay than those with 5,000+, so Snitcher stopped showing ads to big companies.",
+          "quote": "A company size between 11 and 200 is six times more likely to pay than one that's 5,000 or bigger."
+        }
+      ]
+    },
+    {
+      "slug": "compare-prioritise",
+      "q": "With a hundred things to do, how do you decide what comes first?",
+      "common": "Everyone prioritises against a business outcome, not against what's interesting.",
+      "diff": "Sam prioritises inside one channel, picking the work closest to a purchase. Stefan prioritises across the whole budget, protecting what works and ring-fencing tests. Katya prioritises against the company's goal for the quarter and cuts the rest. Their scope runs from narrow to wide: one channel, the whole budget, the company target.",
+      "fit": [
+        [
+          "You own a single channel",
+          "Sam's rule: closest to buying, easiest to win, first."
+        ],
+        [
+          "You own the marketing budget",
+          "Stefan's split: protect the core, ring-fence experiments."
+        ],
+        [
+          "You're drowning in requests",
+          "Katya's filter: does it serve this quarter's target? If not, park it."
+        ]
+      ],
+      "takes": [
+        {
+          "ep": "ep1",
+          "head": "Quick wins with buying intent",
+          "how": "Sam starts with searches that are easy to rank for and close to a purchase, while slower, bigger bets build in the background.",
+          "steps": [
+            "Filter your keyword list by low difficulty and high buying intent",
+            "Start with competitor searches: alternatives, pricing, reviews, \"X vs us\"",
+            "Accept low search volume if the searchers are ready to buy",
+            "Go after broad category terms too, knowing they take longer"
+          ],
+          "example": "For Fibbler, competitor pages like \"ZenABM alternatives\" got only 20 to 50 searches a month but ranked fast, while \"best LinkedIn ads attribution tools\" was the long-term bet.",
+          "quote": "I'd much rather have thirty, forty people searching for this a month that have good buying intent."
+        },
+        {
+          "ep": "ep2",
+          "head": "Protect the core, ring-fence experiments",
+          "how": "Stefan splits time and money so the proven work keeps running while there's always room to test.",
+          "steps": [
+            "Keep most spend on always-on channels you've optimised (about 60% in his example)",
+            "Put a share into brand (around 20%)",
+            "Leave the rest for experiments whose effects are hard to track",
+            "Use your ICP data to say no to work that doesn't fit"
+          ],
+          "example": "His time follows the same shape: about 60% core work, 20% experiments, and 20% for ad hoc requests and firefighting.",
+          "quote": "You don't have to appease everyone and doing that actually dilutes your message."
+        },
+        {
+          "ep": "ep3",
+          "head": "Match everything to the quarter's target",
+          "how": "Katya filters every project through leadership's objective for the quarter.",
+          "steps": [
+            "Ask leadership: what's the main objective and target this quarter?",
+            "Check every project against it",
+            "Keep what contributes; kill, park or deprioritise the rest",
+            "Put revenue-driving work first, and accept some things won't get finished"
+          ],
+          "example": "Coming from corporate roles, she had to get comfortable leaving work imperfect or unfinished at a startup.",
+          "quote": "One of the objectives is to learn how to kill things that don't move the needle."
+        }
+      ]
+    },
+    {
+      "slug": "compare-buy-in",
+      "q": "How do you get leadership to back you?",
+      "common": "Three different tools: Sam shows, Stefan measures, Katya owns.",
+      "diff": "Sam wins one decision at a time by making the problem visible in a live demo. Stefan builds trust over months with data and by helping other teams first. Katya builds trust by taking ownership, failures included, and speaking up directly. Sam's approach suits a single pitch; Stefan's and Katya's are about the long-term relationship.",
+      "fit": [
+        [
+          "You need a yes on one specific idea",
+          "Sam's move: show them the problem live, then let them decide."
+        ],
+        [
+          "You keep losing opinion-versus-opinion debates",
+          "Stefan's move: bring data, and do others' asks first."
+        ],
+        [
+          "You're the only marketer and decisions keep getting second-guessed",
+          "Katya's move: claim ownership and talk directly."
+        ]
+      ],
+      "takes": [
+        {
+          "ep": "ep1",
+          "head": "Show them, then let them decide",
+          "how": "When a founder objected to reaching out to competitors, Sam made the problem visible instead of arguing.",
+          "steps": [
+            "Type one of your money searches into ChatGPT or Google together",
+            "Ask: are buyers likely to book a demo with us right now?",
+            "Show the sources the answer is pulling from",
+            "Explain it's one piece of the puzzle, then hand them the decision"
+          ],
+          "example": "For Fibbler, the AI answer for \"best LinkedIn ads attribution tools\" pulled from a competitor's roundup that listed Fibbler, which made the case for outreach by itself.",
+          "quote": "Do you want us to start being recommended to buyers or not? It's up to you. You make the call."
+        },
+        {
+          "ep": "ep2",
+          "head": "Let data win the argument",
+          "how": "Stefan avoids opinion fights by backing everything with data, and earns goodwill by helping other teams.",
+          "steps": [
+            "Set up dashboards and basic metrics from day one",
+            "After a few months, show what improved and what didn't",
+            "Clear other stakeholders' requests first in each six-week cycle",
+            "Use the trust you've built to ask for experiment budget"
+          ],
+          "example": "If the founder's favourite channel proves itself, they're happy and fund something new. If it doesn't, they fund the fix. Either way, data gets him budget.",
+          "quote": "If you prove them wrong, they're gonna give you the money to fix it."
+        },
+        {
+          "ep": "ep3",
+          "head": "Own the function and talk directly",
+          "how": "Katya earns trust by owning outcomes and raising issues openly.",
+          "steps": [
+            "Make the case that the only marketer has to be trusted with the function",
+            "Take accountability when something you proposed fails",
+            "Agree with sales directly. Nobody senior will settle it for you",
+            "Be transparent about what you need"
+          ],
+          "example": "Her CEO left sales and marketing to agree between themselves on things like event attribution, so direct conversations were the only route.",
+          "quote": "You have to trust me with the function that I own."
+        }
+      ]
+    },
+    {
+      "slug": "compare-brand-value",
+      "q": "How do you prove brand is worth investing in?",
+      "common": "Stefan and Katya both believe brand drives demand, and both accept it's hard to attribute. They make the case differently.",
+      "diff": "Stefan proves brand after the fact: he invests, then points to the knock-on effect in sign-up data. Katya argues for it up front by explaining how buyers actually decide, and makes sure revenue work builds brand as a side effect. One gathers evidence; the other persuades and embeds.",
+      "fit": [
+        [
+          "Leadership only trusts numbers",
+          "Stefan's route: earn trust with paid, then show the knock-on effect in the data."
+        ],
+        [
+          "You can't get brand budget at all",
+          "Katya's route: make every revenue initiative build brand too."
+        ],
+        [
+          "You get one hire for brand",
+          "Katya's pick: a strong social and content manager."
+        ]
+      ],
+      "takes": [
+        {
+          "ep": "ep2",
+          "head": "Earn trust with paid, then show the knock-on effect",
+          "how": "Stefan got the proven channel delivering first, then invested in brand and tracked what happened around it.",
+          "steps": [
+            "Get paid ads performing consistently first",
+            "Hire a dedicated content lead",
+            "Launch employee advocacy on LinkedIn: six people posting 10 to 15 times a month",
+            "Watch direct, organic and ad sign-ups for the knock-on effect"
+          ],
+          "example": "Social impressions went from about 20K to 400–600K a month in six months. Sign-ups from ads rose without the ads changing, and ads became a smaller share of total sign-ups.",
+          "quote": "You are always going to have salespeople or leaders questioning the ROI on your brand efforts."
+        },
+        {
+          "ep": "ep3",
+          "head": "Explain the buyer journey and build brand into everything",
+          "how": "Katya argues from how buyers decide, and makes brand part of the revenue work.",
+          "steps": [
+            "Show leadership the buyer journey: many touchpoints before a sales call",
+            "Point to first impressions, starting with your LinkedIn page",
+            "Design every revenue initiative so it also builds the brand",
+            "If you can make one investment, hire a strong social and content manager"
+          ],
+          "example": "Webinars run for lead generation still build brand through the topic, speakers, landing page and format. Most companies' webinars are forgettable.",
+          "quote": "Even when you do growth initiatives, you still have to remember that there's a brand part to it."
+        }
+      ]
+    },
+    {
+      "slug": "compare-ai-workflow",
+      "q": "How are they using AI day to day?",
+      "common": "All three use AI to remove grunt work, and keep a person making the decisions.",
+      "diff": "Sam uses AI for research: turning calls and SEO data into decisions. Stefan uses it for analysis: giving the whole team direct access to company data. Katya uses it for production: making assets without a design queue. Research, analysis and production map onto three stages of marketing work.",
+      "fit": [
+        [
+          "Your bottleneck is knowing what customers think",
+          "Sam's setup: call recorder plus Claude."
+        ],
+        [
+          "Your bottleneck is getting answers from data",
+          "Stefan's setup: dashboards plus Claude via MCP."
+        ],
+        [
+          "Your bottleneck is making assets",
+          "Katya's setup: brand guideline files plus an agent."
+        ]
+      ],
+      "takes": [
+        {
+          "ep": "ep1",
+          "head": "Mining calls and filtering keywords",
+          "how": "Sam connects his tools to Claude so research that used to take days takes minutes.",
+          "steps": [
+            "Connect your call recorder (Fathom, Gong, Fireflies) to Claude via MCP",
+            "Ask it for top pain points, customer language and competitors from recent calls",
+            "Have AI build the first version of your keyword matrix from that knowledge base",
+            "Connect an SEO tool and filter by difficulty and buying intent"
+          ],
+          "example": "Building a keyword matrix used to mean building it by hand in Google Sheets. Now he prompts it from the research he's already gathered.",
+          "quote": "Look at my last 90 days of calls."
+        },
+        {
+          "ep": "ep2",
+          "head": "Querying company data",
+          "how": "Stefan made company data answerable by anyone on the team, not just analysts.",
+          "steps": [
+            "Start from the tools you have: product analytics, Stripe, your CRM",
+            "Join the data with something like Segment or Redshift, with buy-in from its owners",
+            "Build dashboards in Metabase with Claude's help",
+            "Let anyone ask Claude questions about cohorts through MCP"
+          ],
+          "example": "Snitcher's head of sales, who isn't an engineer, built the dashboards. Now anyone can ask whether a cohort buys better or shows signs of expanding.",
+          "quote": "Even if you can't yourself, Claude will tell you."
+        },
+        {
+          "ep": "ep3",
+          "head": "Producing on-brand assets",
+          "how": "Katya replaced a design request process with an agent that follows the brand rules.",
+          "steps": [
+            "Write your visual guidelines and rules into a set of files",
+            "Give them to an agent along with the brief",
+            "Let it produce on-brand assets like sales one-pagers",
+            "Drop the request process sales used to need"
+          ],
+          "example": "One-pagers went from Figma, to Claude Design on top of existing layouts, to an agent with brand files. She also admits early 2025 AI use felt like cheating.",
+          "quote": "It felt like cheating."
+        }
+      ]
+    },
+    {
+      "slug": "compare-ai-search",
+      "q": "How do you show up in AI search?",
+      "common": "Sam focuses on what to build; Stefan focuses on how to measure it.",
+      "diff": "Sam's playbook is about inputs: the pages to build and the mentions to earn. Stefan's is about measurement: how you appear against competitors and how many buyers credit AI. They're two halves of one system: build with Sam's method, measure with Stefan's.",
+      "fit": [
+        [
+          "You're starting from zero",
+          "Begin with Sam's competitor and comparison pages."
+        ],
+        [
+          "You're already publishing but can't tell if it's working",
+          "Add Stefan's tracking tool and the sign-up question."
+        ],
+        [
+          "You want both",
+          "Build like Sam, measure like Stefan."
+        ]
+      ],
+      "takes": [
+        {
+          "ep": "ep1",
+          "head": "Build the pages and earn the mentions",
+          "how": "Sam focuses on the content AI tools pull from and the sites they trust.",
+          "steps": [
+            "Build comparison and alternatives pages with fair reviews, tables and FAQs",
+            "Find the sources AI answers cite for your money searches",
+            "Reach out to get your brand mentioned there, even on competitors' sites",
+            "Refresh your money pages every three to four months"
+          ],
+          "example": "Fibbler went from zero SEO to about 15% of leads and pipeline from SEO and AI search. Google's AI Overview now cites both Fibbler's own article and a competitor's roundup that lists Fibbler.",
+          "quote": "LLMs like ChatGPT love fresh, unique, updated data."
+        },
+        {
+          "ep": "ep2",
+          "head": "Track it and ask buyers",
+          "how": "Stefan measures AI visibility against competitors and asks buyers directly where they found you.",
+          "steps": [
+            "Use an AI visibility tool (he uses Promptwatch) to compare appearance and sentiment against competitors",
+            "Find gaps in your content and site that it flags",
+            "Make \"how did you hear about us?\" compulsory at sign-up",
+            "Track the AI search share over time"
+          ],
+          "example": "Snitcher's sign-ups crediting AI search rose from 1 in 15 to 1 in 3 in two months, and Stefan says they now rank top among competitors on the tool.",
+          "quote": "Buy a tool like that, analyze your website, compare yourself against your competitors."
+        }
+      ]
+    },
+    {
+      "slug": "compare-failure",
+      "q": "What happens when something doesn't work?",
+      "common": "Both treat failure as data, as long as you learn from it.",
+      "diff": "Stefan's response is analytical: a post-mortem and a cost comparison that changes how future bets are judged. Katya's is personal: building the confidence to keep trying when you're the only marketer. One changes the process; the other changes the mindset. You need both.",
+      "fit": [
+        [
+          "You just wasted budget",
+          "Stefan's move: post-mortem it against what a proven channel would have returned."
+        ],
+        [
+          "You're second-guessing every decision",
+          "Katya's lesson: failure is how you learn what works."
+        ]
+      ],
+      "takes": [
+        {
+          "ep": "ep2",
+          "head": "Run a post-mortem and compare the cost",
+          "how": "Stefan turns a failed bet into a rule for future bets.",
+          "steps": [
+            "Do a post-mortem when an experiment flops",
+            "Compare it with what the same money would have done in a proven channel",
+            "Use that comparison to judge future bets",
+            "Prefer building your own audience (webinars) over expensive sponsorships for now"
+          ],
+          "example": "Snitcher spent about 10K sponsoring a digital conference early on and got nothing. The same money in Google Ads, which they hadn't even maxed out, would have brought more.",
+          "quote": "Why did we even do that?"
+        },
+        {
+          "ep": "ep3",
+          "head": "Get comfortable with failing",
+          "how": "Katya learned that failing is part of the job when you're building marketing alone.",
+          "steps": [
+            "Accept there's no easy playbook in niche, high-value B2B",
+            "Treat a channel that fails as data for the next decision",
+            "Take accountability rather than hiding it",
+            "Stop doubting yourself, as long as you're not failing at everything"
+          ],
+          "example": "As the only marketer at a pre-seed startup, every miss felt like the end of the world because she had to prove marketing's impact. Looking back, it was how she learned.",
+          "quote": "Now I'm so comfortable with failure."
+        }
+      ]
+    }
+  ]
+}

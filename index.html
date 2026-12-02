@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dad, How Do I B2B?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning hub in the host's own show branding
+   IDEA the show's set: maroon wall, cream paper notes pinned to it
+   PICTURE the host's photo as a tilted cream-framed print beside the show title
+   COLOUR maroon-to-black ground with dot grid, cream paper, bright maroon badges
+   TYPE Archivo 900 display + Archivo text
+   LAYOUT home: hero, episodes, library, glossary, coming up. Episode pages: one per episode via #episode-n */
+:root{color-scheme:dark;--bg:#14040a;--m1:#5c0c19;--m2:#2a060d;--cream:#f3e9d2;--cream2:#e6d8b8;--paper-ink:#2b0a10;--ink:#f3e9d2;--mute:#cdb9a8;--badge:#a3172d;--line:rgba(243,233,210,.16)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.dots{background-image:radial-gradient(rgba(243,233,210,.13) 1px,transparent 1.4px),linear-gradient(160deg,var(--m1) 0%,var(--m2) 55%,#0b0205 100%);background-size:22px 22px,100% 100%}
+nav{position:sticky;top:0;z-index:20;background:rgba(20,4,10,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.mark{font-weight:900;font-size:18px;text-decoration:none;letter-spacing:-.02em;margin-right:auto}
+nav .links{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+nav .links a{text-decoration:none;color:var(--mute)}
+nav .links a:hover{color:var(--cream)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--cream);color:var(--paper-ink);text-decoration:none;border:0;font:800 16px Archivo,sans-serif;cursor:pointer}
+.ghostbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(243,233,210,.35);background:transparent;color:var(--cream);font:600 15px Archivo,sans-serif;cursor:pointer;white-space:nowrap;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ffb3c0;outline-offset:3px}
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative}
+.hero.nophoto .wrap{grid-template-columns:minmax(0,1fr)}
+.ghost{position:absolute;right:-2vw;bottom:-6vw;font-weight:900;font-size:clamp(160px,28vw,400px);line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(243,233,210,.1);pointer-events:none;letter-spacing:-.05em}
+h1{font-size:clamp(40px,6.2vw,76px);line-height:1;letter-spacing:-.03em;font-weight:900;margin:0 0 18px;text-wrap:balance}
+.lede{font-size:clamp(17px,1.6vw,20px);max-width:60ch;margin:0 0 10px}
+.promise{color:var(--mute);max-width:60ch;margin:0}
+.host{font-weight:800;margin:22px 0 0}
+.host span{font-weight:400;color:var(--mute)}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:22px 0 26px}
+.stats b{display:block;font-size:34px;font-weight:900;line-height:1}
+.stats span{color:var(--mute);font-size:14px}
+.print{margin:0;justify-self:stretch;width:100%;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45);border:1px solid var(--line)}
+.print img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.print figcaption{position:absolute;left:18px;right:18px;bottom:12px;color:var(--paper-ink);font-weight:800;font-size:16px}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.05;letter-spacing:-.02em;font-weight:900;margin:0 0 10px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 28px;max-width:64ch}
+.badge{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 12px;border-radius:999px;background:var(--badge);color:#fff;font-weight:900;font-size:15px;white-space:nowrap}
+.eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+.epc{display:flex;flex-direction:column;gap:10px;text-decoration:none;border:1px solid var(--line);border-radius:18px;padding:24px;background:rgba(0,0,0,.25);transition:border-color .2s,transform .2s}
+.epc:hover{border-color:rgba(243,233,210,.5);transform:translateY(-2px)}
+.epc h3{margin:6px 0 0;font-size:24px;line-height:1.12;letter-spacing:-.02em;font-weight:900;text-wrap:balance}
+.epc .who{font-weight:800}
+.epc .qline{font-weight:600;font-size:17px;line-height:1.35}
+.epc .thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:6px}
+.epc .who span{font-weight:400;color:var(--mute)}
+.epc p{margin:0;color:var(--mute)}
+.epc .go{margin-top:auto;padding-top:8px;font-weight:800}
+.torn{background:var(--cream);color:var(--paper-ink);padding:22px 22px 26px;margin:20px 0;font-weight:600;font-size:17px;clip-path:polygon(0 4%,6% 0,14% 3%,22% 0,31% 2%,40% 0,52% 3%,61% 0,72% 2%,83% 0,92% 3%,100% 1%,100% 96%,93% 100%,84% 97%,73% 100%,62% 97%,50% 100%,39% 97%,28% 100%,17% 97%,8% 100%,0 97%)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;margin-bottom:16px}
+input[type=search]{width:100%;min-height:48px;font:16px Archivo,sans-serif;padding:0 16px;border-radius:999px;border:1px solid rgba(243,233,210,.35);background:rgba(0,0,0,.35);color:var(--cream)}
+select{min-height:48px;font:16px Archivo,sans-serif;padding:0 14px;border-radius:999px;border:1px solid rgba(243,233,210,.35);background:#1e070d;color:var(--cream);max-width:100%}
+input[type=search]::placeholder{color:#a8958a}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(243,233,210,.3);background:transparent;color:var(--cream);font:500 15px Archivo,sans-serif;cursor:pointer;flex:none}
+.chip[aria-pressed=true]{background:var(--cream);color:var(--paper-ink);border-color:var(--cream);font-weight:700}
+.chip i{font-style:normal;opacity:.7;margin-left:4px}
+.qs{display:grid;gap:12px}
+details.q{border:1px solid var(--line);border-radius:14px;background:rgba(0,0,0,.25)}
+details.q[open]{border-color:rgba(243,233,210,.45);background:rgba(0,0,0,.4)}
+summary{list-style:none;cursor:pointer;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}
+summary::-webkit-details-marker{display:none}
+summary h3{margin:0;font-size:clamp(18px,1.8vw,21px);line-height:1.25;font-weight:800;letter-spacing:-.01em}
+summary .meta{display:block;font-size:13px;color:var(--mute);margin-top:6px}
+.plus{width:32px;height:32px;border-radius:50%;border:1px solid rgba(243,233,210,.35);display:grid;place-items:center;font-weight:800;transition:transform .2s}
+details[open] .plus{transform:rotate(45deg)}
+.ans{padding:0 20px 20px;max-width:78ch}
+.ans p{margin:0 0 10px}
+.ans ul{margin:0 0 6px;padding-left:20px}
+.ans li{margin:6px 0}
+.ans .exm{margin:14px 0 0}
+.ans .qt{margin:14px 0 4px;max-width:60ch}
+.ans .from{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:#ffc2cc}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:14px;color:var(--mute)}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:16px}
+.term{background:var(--cream);color:var(--paper-ink);border-radius:10px;padding:16px}
+.term b{display:block;font-size:17px;font-weight:900;margin-bottom:4px}
+.term p{margin:0;font-size:15px}
+.term small{display:block;margin-top:8px;font-size:13px;font-weight:700;color:var(--badge)}
+.soon{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 32px;border-top:1px solid var(--line)}
+.soon li{padding:14px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:17px}
+.back{display:flex;width:max-content;align-items:center;min-height:44px;font-weight:700;text-decoration:none;color:var(--mute);margin-bottom:12px}
+.back:hover{color:var(--cream)}
+.ephead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.ephead h1{font-size:clamp(34px,4.6vw,58px);margin-top:14px}
+.ex{background:var(--cream);color:var(--paper-ink);border-radius:12px;padding:22px;transform:rotate(1deg);box-shadow:6px 8px 0 rgba(0,0,0,.35)}
+.epthumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:24px;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.ex h4{margin:0 0 4px;font-size:22px;font-weight:900}
+.ex p{margin:0 0 12px;font-size:15px}
+.ex ul{margin:0;padding-left:18px}
+.ex li{margin:6px 0}
+.ex .lbl{font-size:13px;font-weight:800;color:var(--badge);margin:0 0 4px}
+.route{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:0;position:relative;margin-top:12px}
+.route::before{content:"";position:absolute;left:3%;right:3%;top:20px;height:4px;background:var(--badge);border-radius:2px}
+.stop{position:relative;padding:0 10px 0 0}
+.stop .badge{position:relative;width:44px;height:44px;font-size:17px;border:4px solid var(--bg);padding:0}
+.stop h4{margin:14px 0 6px;font-size:17px;line-height:1.2;font-weight:800}
+.stop p{margin:0;font-size:15px;color:var(--mute)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px)}
+.trows{border-top:1px solid var(--line)}
+.trow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.trow b{font-weight:800}
+.trow span{color:var(--mute)}
+.cmps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.cmp{display:flex;flex-direction:column;gap:10px;text-decoration:none;background:var(--cream);color:var(--paper-ink);border-radius:14px;padding:22px;box-shadow:5px 7px 0 rgba(0,0,0,.35);transition:transform .2s}
+.cmp:hover{transform:translateY(-3px)}
+.cmp h3{margin:0;font-size:21px;line-height:1.2;font-weight:900;letter-spacing:-.01em}
+.cmp p{margin:0;font-size:15px}
+.who-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.who-row span{font-size:13px;font-weight:700;background:var(--m2);color:var(--cream);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.col{border:1px solid var(--line);border-radius:16px;background:rgba(0,0,0,.3);overflow:hidden;display:flex;flex-direction:column}
+.col img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.col .in{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.col .g{font-weight:800}
+.col .g span{font-weight:400;color:var(--mute)}
+.col h3{margin:4px 0 0;font-size:21px;line-height:1.2;font-weight:900}
+.col p{margin:0}
+.col .from{margin-top:auto;padding-top:8px;font-weight:700;color:#ffc2cc}
+.lbl2{margin:10px 0 0;font-size:13px;font-weight:800;color:#ffc2cc}
+.steps{margin:0;padding-left:20px}
+.steps li{margin:5px 0}
+.exm{background:rgba(243,233,210,.08);border-left:3px solid var(--badge);border-radius:0 8px 8px 0;padding:12px 14px;font-size:15px;margin-top:6px}
+.exm b{display:block;font-size:13px;color:#ffc2cc;margin-bottom:3px}
+.qt{margin:8px 0 0;background:var(--cream);color:var(--paper-ink);padding:16px 18px;font-weight:700;font-size:16px;border-radius:4px;transform:rotate(-.6deg)}
+.qt cite{display:block;font-style:normal;font-weight:800;font-size:13px;color:var(--badge);margin-top:6px}
+.follow .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.fbtns{display:flex;gap:12px;flex-wrap:wrap}
+.askf{display:grid;gap:12px;max-width:640px}
+.askf .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.askf label{display:grid;gap:6px;font-size:14px;font-weight:700;color:var(--mute)}
+.askf textarea,.askf input{width:100%;font:16px Archivo,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid rgba(243,233,210,.35);background:rgba(0,0,0,.35);color:var(--cream)}
+.askf textarea{min-height:110px;resize:vertical}
+.askf textarea:focus-visible,.askf input:focus-visible{outline:3px solid #ffb3c0;outline-offset:2px}
+.askf .hp{position:absolute;left:-9999px}
+.askf .msg{min-height:1.4em;font-weight:700}
+.askf .msg.ok{color:#b9f0c6}.askf .msg.bad{color:#ffb3c0}
+.asked{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;background:var(--badge);color:#fff;border-radius:999px;padding:4px 10px}
+@media(max-width:600px){.askf .row{grid-template-columns:minmax(0,1fr)}}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;min-height:48px;padding:0 20px;border-radius:999px;border:0;background:var(--badge);color:#fff;font:800 16px Archivo,sans-serif;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.45);transition:transform .2s,opacity .2s}
+.fab:hover{transform:translateY(-2px)}
+.fab.off{opacity:0;pointer-events:none;transform:translateY(12px)}
+.dlg{border:0;padding:0;background:transparent;max-width:min(640px,calc(100vw - 24px));width:100%}
+.dlg::backdrop{background:rgba(8,1,4,.75)}
+.dlgin{background:#1c060c;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);color:var(--ink)}
+.dlgtop{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.x{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid rgba(243,233,210,.35);background:transparent;color:var(--cream);font-size:24px;cursor:pointer}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+@media(max-width:900px){nav{position:static}.hero .wrap,.ephead,.split{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr);gap:18px}.route::before{left:20px;right:auto;top:10px;bottom:10px;width:4px;height:auto}.stop{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 16px}.stop h4{margin:8px 0 4px}.stop p{grid-column:2}}
+@media(max-width:600px){nav .links{gap:16px;font-size:14px}.trow{grid-template-columns:minmax(0,1fr);gap:2px}.bar{grid-template-columns:minmax(0,1fr)}.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.ghost{font-size:180px}}
+@media(prefers-reduced-motion:reduce){.epc,.plus{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="mark" href="#home">Dad, How Do I B2B?</a>
+  <div class="links"><a href="#episodes">Episodes</a><a href="#compare">Compare</a><a href="#questions">Question library</a><a href="#ask">Ask a question</a><a href="#glossary">Glossary</a></div>
+</div></nav>
+
+<div id="home">
+<header class="hero band dots nophoto" id="hero"><div class="wrap">
+  <div>
+    <h1 class="sr">Dad, How Do I B2B?</h1>
+    <p class="lede" id="premise">I ask experienced marketers some of the most basic questions in B2B marketing, and they break down how they've actually done these things at the companies they've worked with.</p>
+    <p class="promise" id="promise">No question is stupid or too simple. If you've ever felt embarrassed to ask it, I'll probably ask it here.</p>
+    <p class="host">Hosted by Ghalib Hassam</p>
+    <div class="stats" id="stats"></div>
+    <a class="btn" id="latest" href="#episodes">Start with the latest episode</a>
+  </div>
+  <figure class="print" id="print" hidden><img id="hostimg" alt="Ghalib Hassam, host of Dad, How Do I B2B?"></figure>
+</div></header>
+
+<main>
+<section class="band" id="episodes"><div class="wrap">
+  <h2>Episodes</h2>
+  <p class="sub">One basic question per episode, a guest who's done the work, and one real company as the example throughout.</p>
+  <div class="eps" id="eps"></div>
+</div></section>
+
+<section class="band dots" id="compare"><div class="wrap">
+  <h2>Same problem, different playbooks</h2>
+  <p class="sub">When guests tackle the same problem, see how each one approaches it, side by side.</p>
+  <div class="cmps" id="cmps"></div>
+</div></section>
+
+<section class="band" id="questions"><div class="wrap">
+  <h2>The question library</h2>
+  <p class="sub">Every question from every episode, answered in plain English. Search it, or filter by topic.</p>
+  <div class="bar">
+    <input type="search" id="qsearch" placeholder="Search questions and answers, e.g. competitor, backlinks, founder" aria-label="Search questions and answers">
+    <select id="epsel" aria-label="Filter by episode"></select>
+    <button class="ghostbtn" id="toggleAll" type="button">Open all</button>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by topic"></div>
+  <div class="qs" id="qs"></div>
+</div></section>
+
+<section class="band dots" id="glossary"><div class="wrap">
+  <h2>Glossary</h2>
+  <p class="sub">Every term guests use, explained the way they used it.</p>
+  <input type="search" id="gsearch" placeholder="Find a term" aria-label="Find a glossary term" style="max-width:420px">
+  <div class="gloss" id="gloss"></div>
+</div></section>
+
+<section class="band" id="ask"><div class="wrap split">
+  <div>
+    <h2>What should I ask next?</h2>
+    <p class="sub">No question is too basic. Send me the one you've been afraid to ask, and I'll put it to a guest who's done the work. If it makes the show, you'll be credited on the answer.</p>
+    <div id="askform"></div>
+  </div>
+  <div id="next">
+    <h2 style="font-size:clamp(24px,2.6vw,32px)">Already on the list</h2>
+    <ul class="soon" id="soon" style="grid-template-columns:minmax(0,1fr)"></ul>
+  </div>
+</div></section>
+</main>
+</div>
+
+<div id="epview" hidden></div>
+<div id="cmpview" hidden></div>
+
+<section class="band dots follow"><div class="wrap">
+  <div><h2 style="margin:0">Follow the show</h2><p class="sub" style="margin:6px 0 0">Watch every episode on YouTube, and follow me on LinkedIn for the breakdowns.</p></div>
+  <div class="fbtns"><a class="btn" id="yt" href="https://www.youtube.com/@GhalibHassam" target="_blank" rel="noopener">Subscribe on YouTube</a><a class="ghostbtn" id="li" href="https://www.linkedin.com/in/ghalibhassam/" target="_blank" rel="noopener">Follow Ghalib on LinkedIn</a></div>
+</div></section>
+
+<button class="fab" id="fab" type="button" hidden>Ask a question</button>
+<dialog class="dlg" id="dlg" aria-labelledby="dlgt">
+  <div class="dlgin">
+    <div class="dlgtop"><h2 id="dlgt" style="font-size:28px;margin:0">What should I ask next?</h2><button class="x" id="dlgx" type="button" aria-label="Close">×</button></div>
+    <p class="sub" style="margin:8px 0 18px">No question is too basic. If it makes the show, you'll be credited on the answer.</p>
+    <div id="dlgform"></div>
+  </div>
+</dialog>
+
+<footer class="band"><div class="wrap">
+  <span>Dad, How Do I B2B? · Hosted by Ghalib Hassam</span>
+  <span id="updated"></span>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let D,epById,topicName;
+
+const qHTML=(q,i,showFrom)=>{const e=epById[q.ep];return `<details class="q" data-i="${i}">
+  <summary><div><h3>${esc(q.q)}</h3><span class="meta">${esc(topicName[q.topic])}${showFrom?` · Ep ${e.num} with ${esc(e.guest)}`:''}</span></div><span class="plus" aria-hidden="true">+</span></summary>
+  <div class="ans"><p>${esc(q.a)}</p>${q.points.length?`<p class="lbl2">Key points</p><ul>${q.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}${q.example?`<div class="exm"><b>In practice</b>${esc(q.example)}</div>`:''}${q.askedBy?`<span class="asked">Asked by ${esc(q.askedBy)}</span>`:''}${q.quote?`<blockquote class="qt">"${esc(q.quote)}"<cite>${esc(e.guest)}</cite></blockquote>`:''}${showFrom?`<a class="from" href="#${esc(e.slug)}">From Ep ${e.num}: ${esc(e.title||e.question)}</a>`:''}</div>
+</details>`};
+const formHTML=(ctx,ph)=>`<form class="askf" data-ctx="${esc(ctx)}" novalidate>
+  <label>Your question<textarea name="question" required placeholder="${esc(ph)}"></textarea></label>
+  <div class="row"><label>Name (optional)<input name="name" autocomplete="name"></label><label>Role and company (optional)<input name="role" autocomplete="organization-title"></label></div>
+  <label>Email (optional, so I can tell you when it's answered)<input name="email" type="email" autocomplete="email"></label>
+  <input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div><button class="btn" type="submit">Send my question</button></div>
+  <p class="msg" role="status"></p>
+</form>`;
+const termHTML=(g,showEp)=>`<div class="term"><b>${esc(g.term)}</b><p>${esc(g.def)}</p>${showEp?`<small>Ep ${epById[g.ep].num} with ${esc(epById[g.ep].guest)}</small>`:''}</div>`;
+
+function home(){
+  $('premise').textContent=D.series.premise;
+  $('promise').textContent=D.series.promise;
+  $('stats').innerHTML=[[D.episodes.length,D.episodes.length===1?'episode':'episodes'],[D.questions.length,'questions answered'],[D.glossary.length,'terms explained']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
+  $('updated').textContent='Last updated '+new Date(D.updated+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  const eps=D.episodes.slice().sort((a,b)=>b.num-a.num);
+  $('latest').href='#'+eps[0].slug;
+  $('eps').innerHTML=eps.map(e=>{const n=D.questions.filter(q=>q.ep===e.id).length;return `<a class="epc" href="#${esc(e.slug)}">
+    <span><span class="badge">Ep ${e.num}</span></span>
+    ${e.thumb?`<img class="thumb" src="${esc(e.thumb)}" alt="">`:''}
+    <h3>${esc(e.title||e.question)}</h3>
+    <span class="who">${esc(e.guest)} <span>· ${esc(e.role)}</span></span>
+    <p>${esc(e.take)}</p>
+    <span class="go">${n} questions answered →</span></a>`}).join('');
+  const short=e=>e.guest.split(' ')[0];
+  $('cmps').innerHTML=(D.compare||[]).map(c=>`<a class="cmp" href="#${esc(c.slug)}"><h3>${esc(c.q)}</h3><p>${esc(c.common)}</p><div class="who-row">${c.takes.map(t=>`<span>Ep ${epById[t.ep].num} · ${esc(short(epById[t.ep]))}</span>`).join('')}</div></a>`).join('');
+  $('askform').innerHTML=formHTML('General','e.g. How do I know if my marketing is actually working?');
+  $('soon').innerHTML=D.upcoming.map(q=>`<li>${esc(q)}</li>`).join('');
+
+  const state={topic:'all',q:'',ep:'all'};
+  $('epsel').innerHTML='<option value="all">All episodes</option>'+D.episodes.map(e=>`<option value="${esc(e.id)}">Ep ${e.num}: ${esc(e.guest)}</option>`).join('');
+  $('epsel').addEventListener('change',ev=>{state.ep=ev.target.value;filter()});
+  const counts={};D.questions.forEach(q=>counts[q.topic]=(counts[q.topic]||0)+1);
+  const chips=$('chips');
+  const drawChips=()=>{chips.innerHTML=[['all','All topics',D.questions.length],...D.topics.map(t=>[t.id,t.name,counts[t.id]||0])].filter(c=>c[2]).map(([id,n,c])=>`<button class="chip" type="button" data-t="${id}" aria-pressed="${state.topic===id}">${esc(n)}<i>${c}</i></button>`).join('')};
+  drawChips();
+  $('qs').innerHTML=D.questions.map((q,i)=>qHTML(q,i,true)).join('')+`<div class="empty" id="qempty" hidden>No questions match that yet. Try a different word, or clear the topic filter.</div>`;
+  const hay=D.questions.map(q=>[q.q,q.a,...q.points,q.quote,topicName[q.topic],epById[q.ep].guest].join(' ').toLowerCase());
+  const items=[...$('qs').querySelectorAll('details.q')];
+  const filter=()=>{let n=0;items.forEach((el,i)=>{const q=D.questions[i];const ok=(state.ep==='all'||q.ep===state.ep)&&(state.topic==='all'||q.topic===state.topic)&&(!state.q||hay[i].includes(state.q));el.hidden=!ok;if(ok)n++});$('qempty').hidden=n>0};
+  chips.addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;state.topic=b.dataset.t;drawChips();filter()});
+  $('qsearch').addEventListener('input',ev=>{state.q=ev.target.value.trim().toLowerCase();filter()});
+  const tog=$('toggleAll');
+  tog.addEventListener('click',()=>{const open=tog.textContent==='Open all';items.forEach(el=>{if(!el.hidden)el.open=open});tog.textContent=open?'Close all':'Open all'});
+  const drawG=f=>{const list=D.glossary.filter(g=>!f||(g.term+' '+g.def).toLowerCase().includes(f));$('gloss').innerHTML=list.length?list.map(g=>termHTML(g,true)).join(''):'<div class="empty">No term matches that.</div>'};
+  drawG('');
+  $('gsearch').addEventListener('input',ev=>drawG(ev.target.value.trim().toLowerCase()));
+}
+
+function episode(e){
+  const qs=D.questions.map((q,i)=>[q,i]).filter(([q])=>q.ep===e.id);
+  const terms=D.glossary.filter(g=>g.ep===e.id);
+  const others=D.episodes.filter(x=>x.id!==e.id).sort((a,b)=>b.num-a.num);
+  $('epview').innerHTML=`
+  <header class="band dots"><div class="wrap">
+    <a class="back" href="#episodes">← All episodes</a>
+    <div class="ephead">
+      <div><span class="badge">Episode ${e.num}</span>
+        <h1>${esc(e.title||e.question)}</h1>
+        <p class="host" style="margin-top:0">${esc(e.guest)} <span>· ${esc(e.role)}</span></p>
+        <p class="promise" style="margin-top:6px">${esc(e.bio)}</p>
+        <div class="torn">${esc(e.take)}</div>
+        ${e.url?`<a class="btn" href="${esc(e.url)}" target="_blank" rel="noopener">Watch the episode on YouTube</a>`:''}
+      </div>
+      <div>${e.thumb?`<a href="${esc(e.url||'#')}" target="_blank" rel="noopener"><img class="epthumb" src="${esc(e.thumb)}" alt="Episode ${e.num} thumbnail"></a>`:''}
+      ${e.example?`<aside class="ex"><p class="lbl">The example company</p><h4>${esc(e.example.name)}</h4><p>${esc(e.example.what)}</p><ul>${e.example.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></aside>`:''}</div>
+    </div>
+  </div></header>
+  <section class="band"><div class="wrap">
+    <h2>Questions in this episode</h2>
+    <p class="sub">In the order they came up in the conversation.</p>
+    <div style="margin-bottom:16px"><button class="ghostbtn" id="epToggle" type="button">Open all</button></div>
+    <div class="qs" id="epqs">${qs.map(([q,i])=>qHTML(q,i,false)).join('')}</div>
+  </div></section>
+  ${e.playbook?.length?`<section class="band dots"><div class="wrap">
+    <h2>${esc(e.playbookTitle||'The process, step by step')}</h2>
+    ${e.playbookIntro?`<p class="sub">${esc(e.playbookIntro)}</p>`:''}
+    <div class="route">${e.playbook.map((s,i)=>`<div class="stop"><span class="badge">${i+1}</span><h4>${esc(s.step)}</h4><p>${esc(s.detail)}</p></div>`).join('')}</div>
+  </div></section>`:''}
+  ${e.tools?.length?`<section class="band"><div class="wrap split">
+    <div><h2>Tools mentioned</h2><p class="sub">What ${esc(e.guest.split(' ')[0])} uses, and what for.</p></div>
+    <div class="trows">${e.tools.map(t=>`<div class="trow"><b>${esc(t.name)}</b><span>${esc(t.use)}</span></div>`).join('')}</div>
+  </div></section>`:''}
+  ${terms.length?`<section class="band dots"><div class="wrap">
+    <h2>Terms from this episode</h2>
+    <div class="gloss">${terms.map(g=>termHTML(g,false)).join('')}</div>
+  </div></section>`:''}
+  <section class="band dots"><div class="wrap split">
+    <div><h2>What would you ask ${esc(e.guest.split(' ')[0])}?</h2><p class="sub">Didn't get your question answered? Send it in. It might make a follow-up episode, credited to you.</p></div>
+    <div>${formHTML('Ep '+e.num+' · '+e.guest,'Your question for '+e.guest.split(' ')[0])}</div>
+  </div></section>
+  ${(()=>{const rel=(D.compare||[]).filter(c=>c.takes.some(t=>t.ep===e.id)&&c.takes.length>1);return rel.length?`<section class="band"><div class="wrap"><h2>How other guests compare</h2><p class="sub">Problems ${esc(e.guest.split(' ')[0])} tackles that other guests approach differently.</p><div class="cmps">${rel.map(c=>`<a class="cmp" href="#${esc(c.slug)}"><h3>${esc(c.q)}</h3><div class="who-row">${c.takes.map(t=>`<span>${esc(epById[t.ep].guest.split(' ')[0])}</span>`).join('')}</div></a>`).join('')}</div></div></section>`:''})()}
+  ${others.length?`<section class="band dots"><div class="wrap"><h2>More episodes</h2><div class="eps">${others.map(x=>`<a class="epc" href="#${esc(x.slug)}"><span><span class="badge">Ep ${x.num}</span></span><h3>${esc(x.title||x.question)}</h3><span class="who">${esc(x.guest)}</span></a>`).join('')}</div></div></section>`:''}`;
+  const t=$('epToggle'),items=[...$('epqs').querySelectorAll('details')];
+  t.addEventListener('click',()=>{const open=t.textContent==='Open all';items.forEach(el=>el.open=open);t.textContent=open?'Close all':'Open all'});
+}
+
+function compareView(c){
+  const others=D.compare.filter(x=>x.slug!==c.slug);
+  $('cmpview').innerHTML=`
+  <header class="band dots"><div class="wrap">
+    <a class="back" href="#compare">← All comparisons</a>
+    <span class="badge">Same problem, different playbooks</span>
+    <h1 style="font-size:clamp(32px,4.4vw,56px);margin-top:14px">${esc(c.q)}</h1>
+    <div class="torn" style="max-width:760px">${esc(c.common)}</div>
+  </div></header>
+  <section class="band"><div class="wrap"><div class="cols">${c.takes.map(t=>{const e=epById[t.ep];return `<article class="col">${e.thumb?`<img src="${esc(e.thumb)}" alt="">`:''}<div class="in">
+    <span><span class="badge">Ep ${e.num}</span></span>
+    <span class="g">${esc(e.guest)} <span>· ${esc(e.role)}</span></span>
+    <h3>${esc(t.head)}</h3><p>${esc(t.how)}</p>
+    ${t.steps?.length?`<p class="lbl2">What they do</p><ol class="steps">${t.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}
+    ${t.example?`<div class="exm"><b>In practice</b>${esc(t.example)}</div>`:''}
+    ${t.quote?`<blockquote class="qt">"${esc(t.quote)}"<cite>${esc(e.guest.split(' ')[0])}</cite></blockquote>`:''}
+    <a class="from" href="#${esc(e.slug)}">Open Ep ${e.num}: ${esc(e.title||e.question)} →</a></div></article>`}).join('')}</div></div></section>
+  ${c.diff?`<section class="band dots"><div class="wrap split">
+    <div><h2>The key difference</h2><p class="lede" style="margin:0">${esc(c.diff)}</p></div>
+    ${c.fit?.length?`<div><h2>Which fits your situation?</h2><div class="trows">${c.fit.map(([a,b])=>`<div class="trow"><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}</div></div>`:''}
+  </div></section>`:''}
+  ${others.length?`<section class="band"><div class="wrap"><h2>More comparisons</h2><div class="cmps">${others.map(x=>`<a class="cmp" href="#${esc(x.slug)}"><h3>${esc(x.q)}</h3><div class="who-row">${x.takes.map(t=>`<span>${esc(epById[t.ep].guest.split(' ')[0])}</span>`).join('')}</div></a>`).join('')}</div></div></section>`:''}`;
+}
+
+function route(){
+  const h=location.hash.slice(1);
+  const e=D.episodes.find(x=>x.slug===h);
+  const c=(D.compare||[]).find(x=>x.slug===h);
+  $('cmpview').hidden=true;
+  if(c){$('home').hidden=true;$('epview').hidden=true;$('cmpview').hidden=false;compareView(c);document.title=c.q+' · Dad, How Do I B2B?';window.scrollTo(0,0);return}
+  if(e){$('home').hidden=true;$('epview').hidden=false;episode(e);document.title=`Ep ${e.num}: ${e.guest} · Dad, How Do I B2B?`;window.scrollTo(0,0);return}
+  $('epview').hidden=true;$('home').hidden=false;document.title='Dad, How Do I B2B?';
+  const t=h&&h!=='home'?document.getElementById(h):null;
+  if(t)t.scrollIntoView();else window.scrollTo(0,0);
+}
+
+const img=$('hostimg');
+img.addEventListener('load',()=>{$('print').hidden=false;$('hero').classList.remove('nophoto')});
+img.src='host.jpg';
+
+document.addEventListener('submit',async ev=>{
+  const f=ev.target.closest('.askf');if(!f)return;ev.preventDefault();
+  const msg=f.querySelector('.msg'),btn=f.querySelector('button');
+  const q=f.question.value.trim();
+  if(!q){msg.className='msg bad';msg.textContent='Add your question first.';f.question.focus();return}
+  if(f.email.value&&!f.email.checkValidity()){msg.className='msg bad';msg.textContent='That email doesn\'t look right.';f.email.focus();return}
+  const fd=new FormData(f);fd.append('context',f.dataset.ctx);fd.append('_subject','New question for Dad, How Do I B2B? ('+f.dataset.ctx+')');
+  btn.disabled=true;msg.className='msg';msg.textContent='Sending…';
+  try{const r=await fetch(D?.series?.formspree||'https://formspree.io/f/xeagylgl',{method:'POST',body:fd,headers:{Accept:'application/json'}});
+    if(!r.ok)throw 0;f.reset();msg.className='msg ok';msg.textContent='Got it, thank you. If it makes the show, you\'ll be credited.'}
+  catch(e){msg.className='msg bad';msg.textContent='That didn\'t send. Please try again in a moment.'}
+  finally{btn.disabled=false}
+});
+
+{
+  const fab=$('fab'),dlg=$('dlg');
+  let formsInView=0;
+  const io=new IntersectionObserver(es=>{es.forEach(x=>formsInView+=x.isIntersecting?1:-1);formsInView=Math.max(0,formsInView);upd()});
+  const watch=()=>{io.disconnect();formsInView=0;document.querySelectorAll('main .askf,#epview .askf').forEach(f=>io.observe(f))};
+  const upd=()=>{fab.hidden=false;fab.classList.toggle('off',scrollY<500||formsInView>0||dlg.open)};
+  addEventListener('scroll',upd,{passive:true});
+  addEventListener('hashchange',()=>setTimeout(()=>{watch();upd()},50));
+  window._fabWatch=()=>{watch();upd()};
+  fab.addEventListener('click',()=>{
+    const h=location.hash.slice(1),e=D&&D.episodes.find(x=>x.slug===h);
+    $('dlgform').innerHTML=e?formHTML('Ep '+e.num+' · '+e.guest+' (floating button)','Your question for '+e.guest.split(' ')[0]+', or anything else'):formHTML('General (floating button)','e.g. How do I know if my marketing is actually working?');
+    dlg.showModal();upd();dlg.querySelector('textarea').focus();
+  });
+  $('dlgx').addEventListener('click',()=>dlg.close());
+  dlg.addEventListener('click',ev=>{if(ev.target===dlg)dlg.close()});
+  dlg.addEventListener('close',upd);
+}
+
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  D=d;epById=Object.fromEntries(D.episodes.map(e=>[e.id,e]));topicName=Object.fromEntries(D.topics.map(t=>[t.id,t.name]));
+  home();route();window.addEventListener('hashchange',route);window._fabWatch&&window._fabWatch();
+}).catch(()=>{$('eps').innerHTML='<div class="empty">The episode data didn\'t load. Refresh the page to try again.</div>'});
+}
+</script>
+</body>
+</html>
