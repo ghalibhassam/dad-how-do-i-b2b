@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-10",
   "series": {
     "name": "Dad, How Do I B2B?",
     "host": "Ghalib Hassam",
@@ -73,6 +73,10 @@
     {
       "id": "career",
       "name": "Your career"
+    },
+    {
+      "id": "paid",
+      "name": "Paid ads"
     }
   ],
   "episodes": [
@@ -309,6 +313,69 @@
       ],
       "thumb": "thumbs/ep3.jpg",
       "title": "How Do I Build a Marketing Function From Scratch?"
+    },
+    {
+      "id": "ep4",
+      "num": 4,
+      "slug": "episode-4",
+      "question": "How do I start running paid ads for a B2B company?",
+      "guest": "Sam Borst",
+      "role": "Runs paid ads, Dapper",
+      "bio": "Runs paid ads at Dapper, a B2B marketing agency, for Dapper itself and its clients, and has been there about three years. Started in sales, door-to-door and cold calling, then taught himself marketing and ran his own conversion rate optimisation gig for e-commerce brands.",
+      "url": "https://www.youtube.com/watch?v=5DT_I2QPuBY",
+      "take": "Reach as much of your ICP as often as you can, show them everything, and when ads don't work, fix the content.",
+      "playbookTitle": "How Sam sets up B2B paid ads",
+      "playbookIntro": "The steps he described, from deciding whether to run ads at all to fixing a campaign that isn't working.",
+      "playbook": [
+        {
+          "step": "Check for product-market fit",
+          "detail": "Ads are a motor on top of what already works. Without fit, post organically first and boost the best posts."
+        },
+        {
+          "step": "Build the company list",
+          "detail": "Define the ICP from historical data and list the companies in it, then commit to them for the long run."
+        },
+        {
+          "step": "Add the job titles",
+          "detail": "Pick the roles you need to reach inside those companies to get your audience size."
+        },
+        {
+          "step": "Set reach and frequency",
+          "detail": "Aim to reach 60 to 80% of the audience, about seven times each, every quarter."
+        },
+        {
+          "step": "Work out the budget",
+          "detail": "Use LinkedIn's cost per thousand members reached to turn those targets into a monthly budget."
+        },
+        {
+          "step": "Show everything to everyone",
+          "detail": "Run social proof, playbook ads and videos to the same list instead of splitting by funnel stage."
+        },
+        {
+          "step": "Measure influence, fix the content",
+          "detail": "Give it a full sales cycle, track influenced revenue, and feed sales call insights back into the ads."
+        }
+      ],
+      "tools": [
+        {
+          "name": "LinkedIn Ads",
+          "use": "The main channel: reaching a fixed company list often enough to be remembered"
+        },
+        {
+          "name": "Meta Ads",
+          "use": "For a product-led client with self-serve sign-up and no sales process"
+        },
+        {
+          "name": "Google Ads",
+          "use": "Also run for some clients; easier to calculate return on"
+        },
+        {
+          "name": "CRM connected to LinkedIn",
+          "use": "Looking back 180 to 365 days at each new lead's ad impressions and engagement"
+        }
+      ],
+      "thumb": "thumbs/ep4.jpg",
+      "title": "How To Run Paid Ads For A B2B Company?"
     }
   ],
   "questions": [
@@ -933,6 +1000,223 @@
       ],
       "quote": "I'm not taking marketing advice from someone who is not qualified.",
       "example": "Many people see marketing as fun and flashy, just images online, so everyone has an opinion on it."
+    },
+    {
+      "ep": "ep4",
+      "topic": "starting",
+      "q": "I've been told to run paid ads and I've never done it. Where do I start?",
+      "a": "Learn as much as you can, fast, then do the work before anyone asks. Sam calls it permissionless proof: show the company how they could improve, and that becomes your proof of concept.",
+      "points": [
+        "Read books and become a nerd for it",
+        "Learn from the best and try to beat them",
+        "Give advice on their ads before you're asked",
+        "Show the work, then offer more"
+      ],
+      "example": "Sam started in sales, door-to-door and cold calling, then taught himself marketing from books, blogs and videos before joining Dapper.",
+      "quote": "I firmly believe in permissionless proof."
+    },
+    {
+      "ep": "ep4",
+      "topic": "icp",
+      "q": "What do I need to work out before I run my first campaign?",
+      "a": "Marketing is saying the right thing to the right people at the right time. In B2B you can't control timing, so focus on targeting and content, which Sam says drive 80% of results.",
+      "points": [
+        "Define your ICP, from historical data if you have it",
+        "Commit to that ICP for a long period",
+        "Get your content strategy clear",
+        "Don't expect results straight away"
+      ],
+      "example": "Dapper works with brands that already have product-market fit, so they start from historical data or define a new ICP with the client.",
+      "quote": "The right timing is something you will never get right in B2B."
+    },
+    {
+      "ep": "ep4",
+      "topic": "brand",
+      "q": "Should I separate quick-win ads from long-term brand ads?",
+      "a": "Sam now looks at it as one thing. If most buyers aren't in market at any moment, reaching more of your ICP also reaches more of the few who are, so early pipeline can happen, but don't count on it.",
+      "points": [
+        "Treat ads as one long-term effort",
+        "Expect the odd early lead as a bonus",
+        "Don't set expectations on quick wins"
+      ],
+      "example": "Using the 95-5 rule, ads that started a week ago can still reach a high-intent buyer who happens to be in market.",
+      "quote": "It's a low hanging fruit that could happen, but I wouldn't put your expectation to it."
+    },
+    {
+      "ep": "ep4",
+      "topic": "fit",
+      "q": "How do I know if my company is ready for paid ads?",
+      "a": "It needs product-market fit first, because ads speed up what already works. Without fit, start with organic posts, see what gets traction, then put money behind the best ones.",
+      "points": [
+        "Check for product-market fit before spending",
+        "Post organically first if you're not sure",
+        "Boost your best organic posts to your ICP"
+      ],
+      "example": "Sam told a B2B founder without product-market fit not to run ads, because he couldn't know if it would work, and to post organically instead.",
+      "quote": "Paid advertising is a motor on top of what they already have, their fundamentals that are in place."
+    },
+    {
+      "ep": "ep4",
+      "topic": "paid",
+      "q": "How do I target people who aren't ready to buy as well as those who are?",
+      "a": "You can't tell who's in market. Pricing page visits or engagement don't prove buying intent. So reach as much of your ICP as often as possible: the more of it you reach, the more in-market buyers you hit.",
+      "points": [
+        "Define your total addressable market within your ICP",
+        "Advertise to those exact companies",
+        "Reach more companies if you want more pipeline",
+        "Don't trust single intent signals"
+      ],
+      "example": "If you only reach 100 companies every three months and about 1% are in market, that's one in-market buyer a quarter, which isn't enough for a business to survive.",
+      "quote": "I basically believe in reaching as much of your ICP as often as possible within a given time frame"
+    },
+    {
+      "ep": "ep4",
+      "topic": "paid",
+      "q": "How do I set the budget for my first campaign?",
+      "a": "Work backwards from the audience. Build a company list, add the job titles you need, then set reach and frequency targets and use LinkedIn's cost estimate to get the monthly budget.",
+      "points": [
+        "Build a company list from your ICP",
+        "Add the job titles you need to reach",
+        "Aim for 60 to 80% audience penetration",
+        "Aim for a frequency of seven or more per quarter"
+      ],
+      "example": "For a CRM product, 1,000 target companies plus marketing and RevOps titles might give 3,000 prospects to reach every quarter. LinkedIn's cost per thousand members reached then gives the monthly budget.",
+      "quote": "You don't want to show up only once within three months, which is very low. You don't build any remembrance."
+    },
+    {
+      "ep": "ep4",
+      "topic": "stakeholders",
+      "q": "How do I get leadership to approve the ad budget?",
+      "a": "Show the math and anchor it in the strategy: why this reach, why this frequency, why it builds demand. If they say there's no budget, shrink the company list instead of spreading too thin.",
+      "points": [
+        "Explain the reach and frequency math",
+        "Tie it to building demand and being remembered",
+        "Cut the company list if the budget is lower"
+      ],
+      "example": "Sam finds these conversations go well because paid has clear math behind it, unlike organic content.",
+      "quote": "Usually those conversations actually go really well because they understand the math behind it."
+    },
+    {
+      "ep": "ep4",
+      "topic": "paid",
+      "q": "How small can a B2B ad campaign be?",
+      "a": "Campaigns don't need to be big, they need to fit the audience. Sam runs evergreen campaigns aimed at one ICP, some at LinkedIn's minimum of 10 euros a day, and they still generate pipeline.",
+      "points": [
+        "Run campaigns continuously, not in short bursts",
+        "Match the budget to the audience size",
+        "Small niches can be saturated cheaply"
+      ],
+      "example": "One client targets a niche of about 900 B2B SaaS and AI startups across a few European countries. 10 euros a day is enough to reach that whole audience every month.",
+      "quote": "Usually we just run a campaign to infinity, so to speak."
+    },
+    {
+      "ep": "ep4",
+      "topic": "channels",
+      "q": "Should I only run LinkedIn ads?",
+      "a": "No. Dapper also runs Google and Meta ads. The right platform depends on the client and how big the offer is.",
+      "points": [
+        "Use LinkedIn for sales-led, higher-ticket offers",
+        "Try Meta when sign-up is self-serve",
+        "Match the channel to how people buy"
+      ],
+      "example": "For a product-led B2B SaaS brand with a self-serve sign-up, no sales process and a low price, Sam runs Meta ads.",
+      "quote": "It really depends on the size of their offer, so to speak."
+    },
+    {
+      "ep": "ep4",
+      "topic": "paid",
+      "q": "How does the sales cycle change how I run the campaign?",
+      "a": "With a long sales cycle you need to keep reaching buyers every month so you're the brand they think of. With a short one, it becomes about return on ad spend: if the ads keep making money, keep running them.",
+      "points": [
+        "Stay visible for the whole cycle, through ads or organic",
+        "Aim to be the brand people think of for the category",
+        "For short cycles, judge on return on ad spend"
+      ],
+      "example": "One client sells private cloud to hospitals with a seven-year sales cycle. The product-led client on Meta gets around 48 forms or leads a month.",
+      "quote": "You have to make sure that the moment that they think of private cloud, they think of X brand"
+    },
+    {
+      "ep": "ep4",
+      "topic": "paid",
+      "q": "Do I need different ads for buyers who aren't ready yet?",
+      "a": "Not necessarily. A clear direct response ad works for both: in-market buyers convert now, and the rest have seen exactly what you do, so they think of you when they're ready.",
+      "points": [
+        "Say who it's for and what problem you solve",
+        "Say why it matters to them",
+        "Add social proof",
+        "Show it consistently over months"
+      ],
+      "example": "Sam's aim is that out-market prospects keep seeing the ad, then move in market a few months later and think of the brand straight away.",
+      "quote": "I think you can actually run both the same content to both buyers"
+    },
+    {
+      "ep": "ep4",
+      "topic": "paid",
+      "q": "Should I split ads by top, middle and bottom of the funnel?",
+      "a": "Sam doesn't. Every ad set targets the same company list, and each shows the brand from a different angle, so buyers get the whole picture of your positioning.",
+      "points": [
+        "Target the same list in every ad set",
+        "Use different angles, not funnel stages",
+        "Skip retargeting-only layers for middle-funnel ads"
+      ],
+      "example": "One ad set runs single images with social proof or new features, another runs playbook ads that break down the offer, and another runs entertaining, educational videos. For one client they also run an awareness piece on why the status quo isn't good enough.",
+      "quote": "You show everything to everyone."
+    },
+    {
+      "ep": "ep4",
+      "topic": "paid",
+      "q": "How do I make the ad message compelling?",
+      "a": "Explain why your solution is better, and anchor it to something they know. In a mature market, compare yourself with the big competitors. In a new market, compare with the status quo. Then back it up with social proof.",
+      "points": [
+        "Say why your solution is superior",
+        "In a mature category, compare against known competitors",
+        "In a new category, compare against the old way",
+        "Add proof, like how many brands you've done it for"
+      ],
+      "example": "If you're building a new CRM, comparing yourself with a spreadsheet makes no sense when buyers already know HubSpot and Salesforce. An AI service, in a younger market, can compare itself with the time and cost of the old way.",
+      "quote": "Why not compare it to the already existing mature competitors within that category?"
+    },
+    {
+      "ep": "ep4",
+      "topic": "paid",
+      "q": "What should my LinkedIn ads be trying to get people to do?",
+      "a": "Mostly not click. Apart from demo ads, the goals are to get noticed by in-market buyers and remembered by everyone else. Optimising for engagement narrows your ads to the few people who click.",
+      "points": [
+        "Don't expect clicks on LinkedIn, except on demo ads",
+        "Aim to be noticed and remembered",
+        "Don't optimise for clicks or engagement",
+        "Remember most of the market consumes passively"
+      ],
+      "example": "An engagement objective tells LinkedIn to show ads only to people who historically click a lot. That excludes the passive majority, who could be just as likely to be in market.",
+      "quote": "For LinkedIn ads, we're not expecting anyone to click on an ad ever."
+    },
+    {
+      "ep": "ep4",
+      "topic": "paid",
+      "q": "How do I measure the return on LinkedIn ads?",
+      "a": "Hard attribution doesn't really work on LinkedIn, because tracking gets lost after the click. Sam measures influenced revenue instead, by connecting the CRM to LinkedIn and looking at each new lead's ad history.",
+      "points": [
+        "Connect your CRM to LinkedIn",
+        "Look back 180 to 365 days from each lead's create date",
+        "Count impressions, video views and clicks",
+        "Treat LinkedIn as always on"
+      ],
+      "example": "If a lead came in during October and had thousands of impressions a month, 20 paid video views and 19 paid clicks, that lead was clearly influenced. Sam asks clients whether they can honestly say otherwise.",
+      "quote": "Can you confidently say that they weren't influenced at all?"
+    },
+    {
+      "ep": "ep4",
+      "topic": "experiments",
+      "q": "How do I know if a campaign isn't working, and how do I fix it?",
+      "a": "Run it for a full sales cycle first. If there are still few in-market leads, it's targeting or content. Targeting is easy to fix, so it usually comes down to the content.",
+      "points": [
+        "Give it at least one full sales cycle",
+        "Turn off audience expansion and the audience network",
+        "Feed sales call insights into your ads",
+        "Use lost deals and first-call objections"
+      ],
+      "example": "Sam says most brands they work with never feed what they hear on sales calls back into their content, which to him is the fundamental of B2B marketing.",
+      "quote": "If it doesn't work, fix your content."
     }
   ],
   "glossary": [
@@ -1200,10 +1484,89 @@
       "term": "Pre-seed",
       "def": "A startup's earliest funding stage, usually before a first major investment round.",
       "ep": "ep3"
+    },
+    {
+      "term": "Permissionless proof",
+      "def": "Doing useful work for a company before you're asked, to prove what you can do.",
+      "ep": "ep4"
+    },
+    {
+      "term": "95-5 rule",
+      "def": "The idea that at any moment only about 5% of B2B buyers are in market to buy, and 95% aren't.",
+      "ep": "ep4"
+    },
+    {
+      "term": "In market / out of market",
+      "def": "Whether a buyer is actively looking to buy right now or not.",
+      "ep": "ep4"
+    },
+    {
+      "term": "TAM",
+      "def": "Total addressable market. All the companies that could realistically buy from you.",
+      "ep": "ep4"
+    },
+    {
+      "term": "Company list",
+      "def": "A list of the specific companies you want your ads to reach, built from your ICP.",
+      "ep": "ep4"
+    },
+    {
+      "term": "Audience penetration",
+      "def": "The share of your target audience your ads actually reach in a period. Sam aims for 60 to 80% a quarter.",
+      "ep": "ep4"
+    },
+    {
+      "term": "Frequency",
+      "def": "How many times, on average, each person sees your ads in a period. Sam aims for seven or more.",
+      "ep": "ep4"
+    },
+    {
+      "term": "Cost per thousand members reached",
+      "def": "A LinkedIn metric estimating what it costs to reach 1,000 people in your audience. Used to work out budget.",
+      "ep": "ep4"
+    },
+    {
+      "term": "Evergreen campaign",
+      "def": "A campaign that runs continuously to the same audience instead of for a fixed period.",
+      "ep": "ep4"
+    },
+    {
+      "term": "ROAS",
+      "def": "Return on ad spend. Revenue generated for every unit of money spent on ads.",
+      "ep": "ep4"
+    },
+    {
+      "term": "Direct response ad",
+      "def": "An ad that's clear about who it's for, the problem it solves and why it matters, and asks for action.",
+      "ep": "ep4"
+    },
+    {
+      "term": "TOFU / MOFU / BOFU",
+      "def": "Top, middle and bottom of the funnel. Content split by how close someone is to buying.",
+      "ep": "ep4"
+    },
+    {
+      "term": "Playbook ad",
+      "def": "An ad that breaks down your solution or service in detail.",
+      "ep": "ep4"
+    },
+    {
+      "term": "Influenced revenue",
+      "def": "Revenue from deals where the buyer clearly saw and engaged with your ads, even if you can't credit the ads alone.",
+      "ep": "ep4"
+    },
+    {
+      "term": "UTM",
+      "def": "Tags added to a link to track where a visit came from. Sam says they often get lost after a LinkedIn click.",
+      "ep": "ep4"
+    },
+    {
+      "term": "Audience expansion",
+      "def": "A LinkedIn setting that shows ads to people outside your chosen targeting. Sam turns it off.",
+      "ep": "ep4"
     }
   ],
   "upcoming": [
-    "How do I start running paid ads for a B2B company?",
     "I know my ideal customer. How do I explain why they should choose us?",
     "How do I get people to know, remember and trust my company?",
     "How do I explain our product's value so customers actually get it?",
@@ -1216,12 +1579,12 @@
     {
       "slug": "compare-first-move",
       "q": "What's the first thing you do in a new marketing role?",
-      "common": "All three start by understanding before doing. None of them opens with tactics.",
-      "diff": "Sam questions whether the channel makes sense at all. Stefan builds the measurement that will judge every channel. Katya starts from what already works and makes it better. One checks the direction, one builds the scoreboard, and one improves what's already there.",
+      "common": "All four start by understanding before doing. None of them opens with tactics.",
+      "diff": "Sam Dunning questions whether the channel makes sense at all. Stefan builds the measurement that will judge every channel. Katya starts from what already works and makes it better. Sam Borst pins down who to target and what to say before spending a cent. One checks the direction, one builds the scoreboard, one improves what's there, and one locks in the audience and message.",
       "fit": [
         [
           "Your founder has already picked a channel for you",
-          "Start like Sam: sanity-check it before committing."
+          "Start like Sam Dunning: sanity-check it before committing."
         ],
         [
           "Nobody can tell you what's working",
@@ -1230,6 +1593,10 @@
         [
           "Something is already working, just messily",
           "Start like Katya: systemise it and raise the bar."
+        ],
+        [
+          "You've been handed a paid ads budget",
+          "Start like Sam Borst: ICP and content first, then the platform."
         ]
       ],
       "takes": [
@@ -1271,18 +1638,31 @@
           ],
           "example": "Workfully already ran events, which suited a high-value service that needs trust. Katya rebuilt everything around them, from landing page copy to follow-up emails to hiring a proper photographer.",
           "quote": "You just have to organize things. You have to build systems."
+        },
+        {
+          "ep": "ep4",
+          "head": "Nail the who and the what",
+          "how": "Before opening an ads platform, Sam focuses on the two things you can control in B2B: who you target and what you say.",
+          "steps": [
+            "Check the company has product-market fit",
+            "Define the ICP from historical data",
+            "Get the content strategy clear",
+            "Commit to that ICP for a long period"
+          ],
+          "example": "Timing is out of your hands in B2B, so Sam says targeting and content drive 80% of results.",
+          "quote": "The right timing is something you will never get right in B2B."
         }
       ]
     },
     {
       "slug": "compare-know-customer",
       "q": "How do you work out who your customer really is?",
-      "common": "Sam and Stefan both go to real evidence, and both look at recently won and churned customers, not long-term fans.",
-      "diff": "Sam goes for the words: what customers say, the problems they describe and the alternatives they considered. Stefan goes for the numbers: which kinds of company actually pay and stay. Sam's output shapes messaging and keywords; Stefan's shapes targeting and lead priority.",
+      "common": "Sam Dunning and Stefan both go to real evidence, and both look at recently won and churned customers, not long-term fans.",
+      "diff": "Sam Dunning goes for the words: what customers say, the problems they describe and the alternatives they considered. Stefan goes for the numbers: which kinds of company actually pay and stay. Sam's output shapes messaging and keywords; Stefan's shapes targeting and lead priority.",
       "fit": [
         [
           "You need messaging, keywords or page copy",
-          "Do it Sam's way: calls and interviews."
+          "Do it Sam Dunning's way: calls and interviews."
         ],
         [
           "You need to decide who to target and who to ignore",
@@ -1290,7 +1670,7 @@
         ],
         [
           "You can do both",
-          "Use Stefan's data to pick who to interview, then Sam's questions to learn their language."
+          "Use Stefan's data to pick who to interview, then Sam Dunning's questions to learn their language."
         ]
       ],
       "takes": [
@@ -1326,11 +1706,11 @@
       "slug": "compare-prioritise",
       "q": "With a hundred things to do, how do you decide what comes first?",
       "common": "Everyone prioritises against a business outcome, not against what's interesting.",
-      "diff": "Sam prioritises inside one channel, picking the work closest to a purchase. Stefan prioritises across the whole budget, protecting what works and ring-fencing tests. Katya prioritises against the company's goal for the quarter and cuts the rest. Their scope runs from narrow to wide: one channel, the whole budget, the company target.",
+      "diff": "Sam Dunning prioritises inside one channel, picking the work closest to a purchase. Stefan prioritises across the whole budget, protecting what works and ring-fencing tests. Katya prioritises against the company's goal for the quarter and cuts the rest. Their scope runs from narrow to wide: one channel, the whole budget, the company target.",
       "fit": [
         [
           "You own a single channel",
-          "Sam's rule: closest to buying, easiest to win, first."
+          "Sam Dunning's rule: closest to buying, easiest to win, first."
         ],
         [
           "You own the marketing budget",
@@ -1386,12 +1766,12 @@
     {
       "slug": "compare-buy-in",
       "q": "How do you get leadership to back you?",
-      "common": "Three different tools: Sam shows, Stefan measures, Katya owns.",
-      "diff": "Sam wins one decision at a time by making the problem visible in a live demo. Stefan builds trust over months with data and by helping other teams first. Katya builds trust by taking ownership, failures included, and speaking up directly. Sam's approach suits a single pitch; Stefan's and Katya's are about the long-term relationship.",
+      "common": "Four different tools: Sam Dunning shows, Stefan measures, Katya owns, Sam Borst calculates.",
+      "diff": "Sam Dunning wins one decision at a time by making the problem visible in a live demo. Stefan builds trust over months with data and by helping other teams first. Katya builds trust by taking ownership, failures included, and speaking up directly. Sam Borst gets budget approved by showing the math behind it. The two Sams suit a single pitch; Stefan's and Katya's approaches are about the long-term relationship.",
       "fit": [
         [
           "You need a yes on one specific idea",
-          "Sam's move: show them the problem live, then let them decide."
+          "Sam Dunning's move: show them the problem live, then let them decide."
         ],
         [
           "You keep losing opinion-versus-opinion debates",
@@ -1400,6 +1780,10 @@
         [
           "You're the only marketer and decisions keep getting second-guessed",
           "Katya's move: claim ownership and talk directly."
+        ],
+        [
+          "You need a budget signed off",
+          "Sam Borst's move: show the reach and frequency math."
         ]
       ],
       "takes": [
@@ -1441,14 +1825,27 @@
           ],
           "example": "Her CEO left sales and marketing to agree between themselves on things like event attribution, so direct conversations were the only route.",
           "quote": "You have to trust me with the function that I own."
+        },
+        {
+          "ep": "ep4",
+          "head": "Show them the math",
+          "how": "Sam turns the budget into a calculation leadership can follow, and anchors it in the strategy behind it.",
+          "steps": [
+            "Size the audience from the company list",
+            "Set reach and frequency targets",
+            "Turn them into a monthly budget",
+            "Explain why: building demand and being remembered"
+          ],
+          "example": "If the founder says the budget isn't there, Sam cuts the company list rather than spreading the money too thin.",
+          "quote": "Usually those conversations actually go really well because they understand the math behind it."
         }
       ]
     },
     {
       "slug": "compare-brand-value",
       "q": "How do you prove brand is worth investing in?",
-      "common": "Stefan and Katya both believe brand drives demand, and both accept it's hard to attribute. They make the case differently.",
-      "diff": "Stefan proves brand after the fact: he invests, then points to the knock-on effect in sign-up data. Katya argues for it up front by explaining how buyers actually decide, and makes sure revenue work builds brand as a side effect. One gathers evidence; the other persuades and embeds.",
+      "common": "Stefan, Katya and Sam Borst all believe brand-building drives demand, and all accept it's hard to attribute. They make the case differently.",
+      "diff": "Stefan proves brand after the fact: he invests, then points to the knock-on effect in sign-up data. Katya argues for it up front by explaining how buyers actually decide, and makes sure revenue work builds brand as a side effect. Sam Borst shows influenced revenue: how much ad exposure each new lead had before they came in. One gathers evidence, one persuades and embeds, one connects exposure to pipeline.",
       "fit": [
         [
           "Leadership only trusts numbers",
@@ -1461,6 +1858,10 @@
         [
           "You get one hire for brand",
           "Katya's pick: a strong social and content manager."
+        ],
+        [
+          "Leadership wants proof that awareness ads lead to deals",
+          "Sam Borst's route: connect your CRM to LinkedIn and show influenced revenue."
         ]
       ],
       "takes": [
@@ -1489,6 +1890,19 @@
           ],
           "example": "Webinars run for lead generation still build brand through the topic, speakers, landing page and format. Most companies' webinars are forgettable.",
           "quote": "Even when you do growth initiatives, you still have to remember that there's a brand part to it."
+        },
+        {
+          "ep": "ep4",
+          "head": "Track influenced revenue",
+          "how": "Sam doesn't try to credit LinkedIn ads with sales directly. He shows how much ad exposure each new lead had before they came in.",
+          "steps": [
+            "Connect the CRM to LinkedIn",
+            "Take each new lead's create date",
+            "Look back 180 to 365 days at their impressions and clicks",
+            "Ask if anyone can say they weren't influenced"
+          ],
+          "example": "A lead with thousands of impressions a month, 20 paid video views and 19 paid clicks is clearly influenced, even if the click trail was lost.",
+          "quote": "Can you confidently say that they weren't influenced at all?"
         }
       ]
     },
@@ -1496,11 +1910,11 @@
       "slug": "compare-ai-workflow",
       "q": "How are they using AI day to day?",
       "common": "All three use AI to remove grunt work, and keep a person making the decisions.",
-      "diff": "Sam uses AI for research: turning calls and SEO data into decisions. Stefan uses it for analysis: giving the whole team direct access to company data. Katya uses it for production: making assets without a design queue. Research, analysis and production map onto three stages of marketing work.",
+      "diff": "Sam Dunning uses AI for research: turning calls and SEO data into decisions. Stefan uses it for analysis: giving the whole team direct access to company data. Katya uses it for production: making assets without a design queue. Research, analysis and production map onto three stages of marketing work.",
       "fit": [
         [
           "Your bottleneck is knowing what customers think",
-          "Sam's setup: call recorder plus Claude."
+          "Sam Dunning's setup: call recorder plus Claude."
         ],
         [
           "Your bottleneck is getting answers from data",
@@ -1556,12 +1970,12 @@
     {
       "slug": "compare-ai-search",
       "q": "How do you show up in AI search?",
-      "common": "Sam focuses on what to build; Stefan focuses on how to measure it.",
-      "diff": "Sam's playbook is about inputs: the pages to build and the mentions to earn. Stefan's is about measurement: how you appear against competitors and how many buyers credit AI. They're two halves of one system: build with Sam's method, measure with Stefan's.",
+      "common": "Sam Dunning focuses on what to build; Stefan focuses on how to measure it.",
+      "diff": "Sam Dunning's playbook is about inputs: the pages to build and the mentions to earn. Stefan's is about measurement: how you appear against competitors and how many buyers credit AI. They're two halves of one system: build with Sam's method, measure with Stefan's.",
       "fit": [
         [
           "You're starting from zero",
-          "Begin with Sam's competitor and comparison pages."
+          "Begin with Sam Dunning's competitor and comparison pages."
         ],
         [
           "You're already publishing but can't tell if it's working",
@@ -1569,7 +1983,7 @@
         ],
         [
           "You want both",
-          "Build like Sam, measure like Stefan."
+          "Build like Sam Dunning, measure like Stefan."
         ]
       ],
       "takes": [
@@ -1604,8 +2018,8 @@
     {
       "slug": "compare-failure",
       "q": "What happens when something doesn't work?",
-      "common": "Both treat failure as data, as long as you learn from it.",
-      "diff": "Stefan's response is analytical: a post-mortem and a cost comparison that changes how future bets are judged. Katya's is personal: building the confidence to keep trying when you're the only marketer. One changes the process; the other changes the mindset. You need both.",
+      "common": "All three treat failure as data, as long as you learn from it.",
+      "diff": "Stefan's response is analytical: a post-mortem and a cost comparison that changes how future bets are judged. Katya's is personal: building the confidence to keep trying when you're the only marketer. Sam Borst's is practical: wait a full sales cycle, then fix the targeting and the content. One changes the process, one the mindset, and one the campaign itself.",
       "fit": [
         [
           "You just wasted budget",
@@ -1614,6 +2028,10 @@
         [
           "You're second-guessing every decision",
           "Katya's lesson: failure is how you learn what works."
+        ],
+        [
+          "Your ads aren't bringing in leads",
+          "Sam Borst's fix: give it a full sales cycle, then rework the content."
         ]
       ],
       "takes": [
@@ -1642,6 +2060,19 @@
           ],
           "example": "As the only marketer at a pre-seed startup, every miss felt like the end of the world because she had to prove marketing's impact. Looking back, it was how she learned.",
           "quote": "Now I'm so comfortable with failure."
+        },
+        {
+          "ep": "ep4",
+          "head": "Wait a full cycle, then fix the content",
+          "how": "Sam gives a campaign a whole sales cycle before judging it. If it still fails, he checks targeting quickly, then looks at the content.",
+          "steps": [
+            "Run it for a full sales cycle",
+            "Fix targeting first, the quick part",
+            "Pull in sales call insights and objections",
+            "Rework the content around them"
+          ],
+          "example": "Most brands they work with never feed what they hear on sales calls back into their ads.",
+          "quote": "If it doesn't work, fix your content."
         }
       ]
     }
